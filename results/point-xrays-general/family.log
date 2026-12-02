@@ -1,0 +1,5 @@
+on curve 1, torsion order 12, order(A), 0 means infinite: 0
+p=23; 12A mod p = [7, 21]
+rank bounds [1, 1]
+torsion structure and PARI generators [12, [12], [[0, 0]]]
+canonical height of A (numerical diagnostic only) 1.2670047198606320175732825963659379659

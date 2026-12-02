@@ -1,0 +1,544 @@
+certifying n=6, T=(0, 1, 2, 3), degree=3
+weight 0: rank 62 of 62
+weight 1: rank 60 of 60
+weight 2: rank 60 of 60
+weight 3: rank 62 of 62
+weight 4: rank 60 of 60
+weight 5: rank 60 of 60
+certifying n=6, T=(0, 1, 2, 4), degree=3
+weight 0: rank 62 of 62
+weight 1: rank 60 of 60
+weight 2: rank 60 of 60
+weight 3: rank 62 of 62
+weight 4: rank 60 of 60
+weight 5: rank 60 of 60
+certifying n=6, T=(0, 1, 3, 4), degree=3
+weight 0: rank 62 of 62
+weight 1: rank 60 of 60
+weight 2: rank 60 of 60
+weight 3: rank 62 of 62
+weight 4: rank 60 of 60
+weight 5: rank 60 of 60
+certifying n=7, T=(0, 1, 2, 3), degree=4
+weight 0: rank 1518 of 1518
+weight 1: rank 1518 of 1518
+weight 2: rank 1518 of 1518
+weight 3: rank 1518 of 1518
+weight 4: rank 1518 of 1518
+weight 5: rank 1518 of 1518
+weight 6: rank 1518 of 1518
+certifying n=7, T=(0, 1, 2, 4), degree=4
+weight 0: rank 1518 of 1518
+weight 1: rank 1518 of 1518
+weight 2: rank 1518 of 1518
+weight 3: rank 1518 of 1518
+weight 4: rank 1518 of 1518
+weight 5: rank 1518 of 1518
+weight 6: rank 1518 of 1518
+certifying n=7, T=(0, 1, 2, 5), degree=4
+weight 0: rank 1518 of 1518
+weight 1: rank 1518 of 1518
+weight 2: rank 1518 of 1518
+weight 3: rank 1518 of 1518
+weight 4: rank 1518 of 1518
+weight 5: rank 1518 of 1518
+weight 6: rank 1518 of 1518
+certifying n=7, T=(0, 1, 3, 4), degree=4
+weight 0: rank 1518 of 1518
+weight 1: rank 1518 of 1518
+weight 2: rank 1518 of 1518
+weight 3: rank 1518 of 1518
+weight 4: rank 1518 of 1518
+weight 5: rank 1518 of 1518
+weight 6: rank 1518 of 1518
+certifying n=7, T=(0, 1, 3, 5), degree=4
+weight 0: rank 1518 of 1518
+weight 1: rank 1518 of 1518
+weight 2: rank 1518 of 1518
+weight 3: rank 1518 of 1518
+weight 4: rank 1518 of 1518
+weight 5: rank 1518 of 1518
+weight 6: rank 1518 of 1518
+certifying n=8, T=(0, 1, 2, 3, 4), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=8, T=(0, 1, 2, 3, 5), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=8, T=(0, 1, 2, 3, 6), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=8, T=(0, 1, 2, 4, 5), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=8, T=(0, 1, 2, 4, 6), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=8, T=(0, 1, 2, 5, 6), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=8, T=(0, 1, 3, 4, 6), degree=3
+weight 0: rank 325 of 325
+weight 1: rank 325 of 325
+weight 2: rank 325 of 325
+weight 3: rank 325 of 325
+weight 4: rank 325 of 325
+weight 5: rank 325 of 325
+weight 6: rank 325 of 325
+weight 7: rank 325 of 325
+certifying n=10, T=(0, 1, 2, 3, 4, 5), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 4, 6), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 4, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 4, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 5, 6), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 5, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 5, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 6, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 6, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 3, 7, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 4, 5, 6), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 4, 5, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 4, 5, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 4, 6, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 4, 6, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 4, 7, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 5, 6, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 5, 6, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 2, 5, 7, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 3, 4, 6, 7), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 3, 4, 6, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=10, T=(0, 1, 3, 5, 6, 8), degree=3
+weight 0: rank 1148 of 1148
+weight 1: rank 1148 of 1148
+weight 2: rank 1148 of 1148
+weight 3: rank 1148 of 1148
+weight 4: rank 1148 of 1148
+weight 5: rank 1148 of 1148
+weight 6: rank 1148 of 1148
+weight 7: rank 1148 of 1148
+weight 8: rank 1148 of 1148
+weight 9: rank 1148 of 1148
+certifying n=9, T=(0, 1, 2, 3, 4), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 3, 5), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 3, 6), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 3, 7), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 4, 5), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 4, 6), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 4, 7), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 5, 6), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 5, 7), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 2, 6, 7), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 3, 4, 6), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 3, 4, 7), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 3, 5, 6), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+certifying n=9, T=(0, 1, 3, 5, 7), degree=4
+compatibility 0 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 1 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 2 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 3 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 4 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 5 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+compatibility 6 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1840 1840
+compatibility 7 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1839 1839
+compatibility 8 [0, 5, 10, 15, 16, 21, 26, 31, 32, 3, 22, 11] 1841 1841
+quartic dual (0, 0) 320
+quartic dual (0, 1) 304
+quartic dual (1, 0) 304
+quartic dual (1, 1) 304
+quartic dual (2, 0) 320
+quartic dual (2, 1) 304
+quartic dual (3, 0) 304
+quartic dual (3, 1) 304
+quartic dual (4, 0) 320
+quartic dual (4, 1) 304
+quartic dual (5, 0) 304
+quartic dual (5, 1) 304
+quartic dual (6, 0) 320
+quartic dual (6, 1) 304
+quartic dual (7, 0) 304
+quartic dual (7, 1) 304
+compatibility (0, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (0, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3728 3728
+compatibility (1, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (1, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3696 3696
+compatibility (2, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (2, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3728 3728
+compatibility (3, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (3, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3696 3696
+compatibility (4, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (4, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3728 3728
+compatibility (5, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (5, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3696 3696
+compatibility (6, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (6, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3728 3728
+compatibility (7, 0) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3680 3680
+compatibility (7, 1) [0, 5, 10, 15, 16, 21, 26, 31, 3, 22, 11, 18] 3696 3696
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 2.555s
+
+OK
+elapsed=553.04 peak_KiB=1182392

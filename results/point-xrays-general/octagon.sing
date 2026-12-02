@@ -1,0 +1,14 @@
+ring R=0,(u,v,w,z),dp;
+poly da=u*(z-1)-v*(w-1);
+poly db=w*(v-1)-z*(u-1);
+poly ax=u*(z-w); poly ay=v*(z-w);
+poly bx=w*(v-u); poly by=z*(v-u);
+poly H=-u*v*w+u*v*z-u*w*z+u*w+v*w*z-v*z;
+poly X=u*z-v*w;
+poly Y=(u-1)*(z-1)-(v-1)*(w-1);
+ideal errors=ax*db*v-by*da*w+X*H,
+ (ax-da)*db*(z-1)-(by-db)*da*(u-1)+Y*H,
+ bx*da*z-ay*db*u-X*H,
+ (bx-db)*da*(v-1)-(ay-da)*db*(w-1)-Y*H;
+errors;
+quit;

@@ -1,0 +1,44 @@
+{
+  "sources": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      17,
+      0
+    ],
+    [
+      23,
+      0
+    ]
+  ],
+  "box": [
+    -3,
+    5,
+    -3,
+    4
+  ],
+  "mode": "avoid",
+  "verdict": "s VERIFIED",
+  "sha256": {
+    "instance.cnf": "c11736227f990d5d6c2b62dbfb5273d402fbc00e8a0ba1e0df329809cbb5ff90",
+    "proof.drat": "03fb6261abd3702d04486d0f6637d7596f59c7f2a18a088fe3c822211bc226c8"
+  }
+}

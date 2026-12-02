@@ -1,0 +1,1 @@
+Contributions from other fields of mathematics and science are welcome. Give the result a precise statement and identify its source. Include a check that a stranger can run and an independent cross-check that records what it tested.

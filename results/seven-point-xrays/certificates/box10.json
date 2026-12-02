@@ -1,0 +1,11 @@
+{
+  "side": 10,
+  "cases": 484,
+  "verdict": "s VERIFIED",
+  "variables": 14878,
+  "clauses": 713779,
+  "sha256": {
+    "residual.cnf": "6c70550a3cf659358fa9d41859e077e87e49b2f958979012fe21e12af05edcf6",
+    "residual.drat": "dd802812f1ecdad5de8a147bc5e4bcb101250e6cbd4310641daadc66a10a56fd"
+  }
+}

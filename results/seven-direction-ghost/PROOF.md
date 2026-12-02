@@ -1,0 +1,31 @@
+# A finite-dimensional proof of the low-degree Bézout step
+
+This replaces the appeal to projective plane Bézout in section 5 of NOTES.md. It uses only rational polynomials and distinct rational sites. The lower-bound argument elsewhere in those notes is unchanged.
+
+Let nonzero relatively prime polynomials f and g have total degrees m,n at most three. If there were more than mn common sites, choose a subset S of exactly mn+1. Write V_j for the rational vector space of plane polynomials of total degree at most j. Evaluation V₉ → ℚˢ is onto. For each p in S, multiply, over all other sites z, an affine linear polynomial equal to one at p and zero at z. A coordinate in which p and z differ provides such a factor by translating and rescaling that coordinate. The resulting indicator has degree at most mn ≤ 9.
+
+Inside V₉ the multiples of f form a subspace of dimension dim V_(9−m), by injectivity of multiplication and additivity of total degree on nonzero products. The corresponding assertion holds for g. The intersection consists of multiples of fg by relative primality, hence has dimension dim V_(9−m−n). Both subspaces vanish on S. Their sum therefore lies in the evaluation kernel, giving
+
+    |S| ≤ dim V₉ − dim V_(9−m) − dim V_(9−n) + dim V_(9−m−n) = mn.
+
+The equality follows from dim V_j = (j+1)(j+2)/2 by counting pairs of exponents. This contradicts the chosen size of S and includes constant residuals. Taking the gcd in ℚ[x,y] suffices for this proof.
+
+## Removing residual sites by interpolation
+
+There is also a shorter route from the gcd bound to a conic of degree at most two. Let B be the nonzero gcd and E the set of sites off B. For each p in E the same indicator construction gives r of degree at most |E|−1 isolating p within E. The polynomial Br vanishes on every site except p and is nonzero at p. Matching through degree seven excludes this whenever deg B + |E|−1 ≤ 7. For gcd degree one or two the residual bounds four and one suffice. For degree zero, E is the whole disjoint union and has even size, so the bound nine improves to eight. The gcd cannot have degree three since that would make both residuals constant and the two cubics proportional. This proves the existence of one nonzero polynomial of degree at most two containing every site. It bypasses the hull-vertex count in the common-factor step. A geometric exclusion for all such conics, including reducible ones, is still required.
+
+## Applying the coordinate normalization directly to a ghost
+
+For the lower bound it suffices to reach one balanced coordinate system for each hypothetical ghost. Consider all ghosts of the same colour size and minimize the sum of the 2-adic determinant valuations over ordered pairs of different directions. After any integer coordinate map T of determinant δ equal to one or two, divide each image direction with two even entries by two. Write cᵢ for this divisor, otherwise one. The line labels obey cᵢ det(D′ᵢ,Tp) = δ det(Dᵢ,p). Equality of histograms is consequently preserved, including unoccupied bins, and injectivity preserves size and disjointness. The energy change is 42 ν₂(δ) − 12 times the number of divided directions. The identity coordinate map therefore rules out two even entries at the minimum. Applying the three determinant-two maps (a,2b), (b,−2a), (a+b,2b) bounds each parity class by three. Since there are seven directions, one class has three members. An integral determinant-one change takes it to horizontal modulo two. This order of operations avoids having to transport an already computed Hankel matrix back to the original coordinates.
+
+## A conic exclusion using finite coordinate sets
+
+This alternative to the affine-group classification uses the size bound of eighteen sites. Work over a field K of degree at most two over ℚ. Invertible affine coordinate changes preserve the following property. Through each site there is another site along each of seven pairwise nonparallel directions. Write u,v for the two components of a direction. Two directions with u nonzero have different slopes v/u, and at most one direction has u zero.
+
+A finite nonempty set in K cannot agree with a nontrivial translate of itself. Sum its elements before and after translation and use characteristic zero. Consequently sites cannot all lie on two levels X=h,k. A transverse direction forces a site on each level. It gives a translation by (k−h)v/u from the set of Y-values at h onto that at k. Two transverse slopes give different translations, which is impossible. This also excludes a single level.
+
+On a parabola X²=bY+c, a transverse chord from p to q satisfies Xq+Xp=b v/u. For each transverse direction the finite set of X-values is therefore a translate of its negative. Uniqueness of translation forces b=0 upon comparing two slopes. The remaining equation X²=c has at most two levels, already excluded.
+
+On XY=c, a direction with u=0 would force Xp=0 at every site by the two distinct Y-values on its chord. The analogous conclusion holds for v=0. Both cases were excluded. Subtracting the two product equations for a chord now gives Xq=−(u/v)Yp and Yq=−(v/u)Xp, even when c=0. Hence multiplication by each of the seven distinct nonzero numbers −u/v takes the nonzero Y-values onto the nonzero X-values. The former set is nonempty and its size n is at most eighteen. Taking the product of all its values shows that each multiplier divided by the first is an n-th root of unity in K. This gives seven distinct roots. The finite group of n-th roots in a field is cyclic, of some order m ≤ n. A generator is a primitive m-th root, so its cyclotomic degree φ(m) is at most two. Every integer from seven through eighteen has totient greater than two, giving the contradiction.
+
+For completeness, write a conic as ax²+bxy+cy²+dx+ey+f=0. If a≠0 put X=2ax+by+d and Y=y. Then X²=ΔY²+(2bd−4ae)Y+d²−4af with Δ=b²−4ac. If Δ=0 this is the parabola case. Otherwise translate Y to complete the square and adjoin a square root of Δ. The two independent coordinates X±√Δ Y have constant product. If a=0 and c≠0 interchange x,y. The remaining bilinear case is a translated constant product when b≠0 and a line or a nonzero constant equation otherwise. All changes have nonzero linear determinant.

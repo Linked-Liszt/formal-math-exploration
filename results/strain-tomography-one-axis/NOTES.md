@@ -1,0 +1,65 @@
+# NOTES — strain-tomography-one-axis (run W4-E, 19:08–19:26 CST)
+
+## What the sources say (abstract pages fetched once with curl into .scratch, searched locally)
+
+* **arXiv 2608.12364 v1** (Wensrich, Holman, Courdurier, Lionheart, per the lead), https://arxiv.org/abs/2608.12364v1
+  The abstract claims that single-axis TRT data from high-energy XRD plus mechanical equilibrium is uniquely
+  solvable for isotropic samples with known elastic constants and non-zero Poisson ratio. It also claims the
+  Fourier-domain system is invertible outside finitely many measure-zero "characteristic planes".
+  **v2** (https://arxiv.org/abs/2608.12364v2) has the same abstract. Its comment field says an error in
+  Equation 14 significantly changed the conclusions. Our `one_axis_kernel` / `shear_symbol_invisible` show the
+  per-frequency system has a one-dimensional kernel at **every** `k ∦ a`, not only on planes. The compact witness
+  in PROOF.md §3 (support inside the body, so traction-free; divergence-free; isotropic; any ν ≠ 0) is an
+  explicit counterexample to the v1 claim as stated in its abstract. We did not read the body of v1 or v2, so we
+  cannot say whether v2's revised conclusion already contains this kernel.
+* **arXiv 2512.10993** (eigenstrain tomography counterexamples; the lead's `xtm-wensrich-eigenstrain2026` is
+  probably its journal version, not checked), https://arxiv.org/abs/2512.10993. It gives counterexamples for
+  reconstruction from a **single measured strain component**. It shows that an isotropic sample's elastic strain
+  is determined by three measured components (the three shear or the three diagonal ones). It also shows that any
+  residual stress arises from a diagonal eigenstrain. This is a different data model from per-ray TRT, and our
+  result is not contained in it.
+* **Lionheart–Withers, "Diffraction tomography of strain"**, Inverse Problems 2015 (MIMS eprint
+  https://eprints.maths.manchester.ac.uk/2171/). From the search-engine summary only, full text not read: a moment
+  of the ring data gives the TRT; Bragg-edge data give only the ray average (LRT); the full tensor can be
+  reconstructed from rotations about six directions not on a projective conic; fewer axes are left open.
+* **Desai–Lionheart 2016**, https://arxiv.org/abs/1511.05305: explicit TRT inversion from three orthogonal axes.
+  The abstract was checked on 2026-11-28 by the lead's author; this run did not re-check it.
+* **Hendriks et al., Bayesian triaxial strain tomography**, https://arxiv.org/abs/1903.02158 (abstract page read
+  2026-11-29). The abstract says they present numerical evidence of triaxial strain tomography from a single
+  rotation axis, using a GP prior that satisfies equilibrium; it does not state the forward model.
+  Our kernel says exact-data uniqueness fails in the isotropic TRT+EQ
+  model. Any such reconstruction of the torsion-about-axis component comes from the prior (or from finite-Bragg-angle
+  information, if their forward model keeps it). Their forward model was not checked. **Next run:** read §2 of
+  1903.02158 and say which.
+* **Modregger et al., X-ray strain and stress tensor tomography**, https://arxiv.org/abs/2504.05796 (search
+  summary only): reconstruction of the axial normal component per axis, six axes.
+* Wensrich et al. SIAM 2025, LRT plus equilibrium (lead source): not re-read.
+
+Searches run on 2026-11-29 (WebSearch, standard):
+1. "transverse ray transform strain tomography single rotation axis null space equilibrium residual stress"
+2. "diffraction strain tomography torsion invisible rotation axis shear strain component cannot be reconstructed"
+3. "Lionheart Withers 'diffraction tomography of strain' transverse ray transform high energy"
+
+None of the results states the explicit kernel `wvᵀ+vwᵀ`, its torsion reading, the second-axis factor
+`(w·v_b)(v·v_b)` / `k₁k₂k₃|k|⁴`, or the odd-ring-harmonic remark. This is a three-query screen, not a
+literature review. Sharafutdinov's book and the TRT literature on partial data (e.g. "TRT incomplete data", Lionheart
+and co-authors) were not searched and should be before any priority claim.
+
+## What was done
+
+1. Forward models written out (PROOF.md §1). MIX expansion: `κᵀεκ = cos²θ nᵀεn − sin2θ nᵀεu + sin²θ uᵀεu`.
+2. `verify.py`: exact ranks over Q for LRT/TRT/MIX/MIXEVEN with and without EQ, one axis (generic `k`, `k ∥ a`),
+   two orthogonal axes (generic and coordinate planes), two non-orthogonal axes (plane and cone loci), LRT with
+   two and three axes, and the exceptional Bragg angle `sin²θ = ν/(1+ν)` (exact test at ν = 9/16). 0 failures.
+3. `Check.lean`: seven headline theorems plus the certificate lemma `kernel_poly`, all checked; axioms standard. The first attempt failed only on the `×₃` notation
+   (not in scope); `crossProduct` is used directly instead.
+
+## Not done / next run
+
+* (Done at 19:21: the general-`k` forward direction `one_axis_kernel_general`, from a certificate generated by
+  `.scratch/strain-tomography-one-axis/gen.py` via the resolution of identity; see PROOF.md §2.)
+* Lean: the Fourier slice step and the real-space witness (`∂_u`-derivative argument of PROOF.md §3); the latter
+  needs only FTC on lines with compact support, as in `results/magnetic-tomography-kernel/Check.lean`.
+* Stability: lower singular value of the two-axis per-frequency map as a function of the angle; ring-sector and
+  detector-centre confounding for the odd harmonic; elastic anisotropy (cubic) — the kernel may change dimension.
+* Read the body of 2608.12364v2 and 1903.02158 to settle priority and the forward model.

@@ -1,0 +1,6 @@
+'PointXRays.affine_area' depends on axioms: [propext, Quot.sound]
+'PointXRays.affine_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PointXRays.three_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PointXRays.cubic_blocks' depends on axioms: [propext]
+'PointXRays.octagon_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PointXRays.antipodal_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

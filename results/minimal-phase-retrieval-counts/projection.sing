@@ -1,0 +1,17 @@
+// Complexification of normalized real coefficient vectors. a,b encode p,bar(p);
+// c,d encode q,bar(q). Vectors are individually scaled to Euclidean norm 1.
+// Inner product = h/2. Both products must equal 3(h/2)z.
+ring r=0,(a0,a1,a2,b0,b1,b2,c0,c1,c2,d0,d1,d2),dp;
+poly h=a0*d0+a1*d1+a2*d2+b0*c0+b1*c1+b2*c2;
+ideal M=a0*c0,2*(a1*c0+a0*c1)-3*h,
+ a0*c2+a1*c1+a2*c0,a1*c2+a2*c1,a2*c2,
+ b0*d0,2*(b1*d0+b0*d1)-3*h,
+ b0*d2+b1*d1+b2*d0,b1*d2+b2*d1,b2*d2,
+ a0*b0+a1*b1+a2*b2-1,c0*d0+c1*d1+c2*d2-1;
+if (defined(emitLift)) {
+  matrix witnesses=lift(M,ideal(1));
+  for (int j=1;j<=nrows(witnesses);j++) { print(string(witnesses[j,1])); }
+} else {
+  reduce(1,std(M));
+}
+quit;

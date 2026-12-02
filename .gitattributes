@@ -1,0 +1,14 @@
+results/five-floodlights/tree36.bin.xz filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/height8-3.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/lift-model-10335-11.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/lift-model-10335-12.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/lift-model-8319-16.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/lift-model-8319-17.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/slopes10-points12-line3.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/slopes9-points10-line3.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-52-78/certificates/slopes9-points11-line5.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-finite-groups/certificates/proofs-13.tar.xz filter=lfs diff=lfs merge=lfs -text
+results/fuglede-three-dim/certificates/k8-n10-h3.zip filter=lfs diff=lfs merge=lfs -text
+results/fuglede-three-dim/certificates/k9-n11-h4.zip filter=lfs diff=lfs merge=lfs -text
+results/seven-point-xrays/certificates/box10.drat.gz filter=lfs diff=lfs merge=lfs -text
+results/sparse-periodic-threshold/supports.csv filter=lfs diff=lfs merge=lfs -text

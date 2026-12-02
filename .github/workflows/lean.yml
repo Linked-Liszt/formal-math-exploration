@@ -1,0 +1,43 @@
+name: Lean
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Run every check, including unchanged ones
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: .ci-cache
+          key: verified-lean-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: verified-lean-
+      - name: Count the Lean files whose inputs changed
+        id: pending
+        run: echo "count=$(python3 .github/scripts/run_checks.py lean --count ${{ inputs.all && '--all' || '' }})" >> "$GITHUB_OUTPUT"
+      - uses: leanprover/lean-action@v1
+        if: steps.pending.outputs.count != '0'
+        with:
+          lake-package-directory: lean
+          use-mathlib-cache: true
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+      - name: Check the Lean files whose inputs changed
+        if: steps.pending.outputs.count != '0'
+        run: python3 .github/scripts/run_checks.py lean ${{ inputs.all && '--all' || '' }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .ci-cache
+          key: verified-lean-${{ github.run_id }}-${{ github.run_attempt }}

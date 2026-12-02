@@ -1,0 +1,37 @@
+[
+ [
+  8335,
+  "3dfdd69421d9fe8ee6f0a2e1d3dc9164ec6b690b4bb9c1c3fb7afbe8529104a8",
+  "ffe9aaeaa2a2d5048174df0b80599ef0197ec024c4b051bc9860cff58ef7f9f3",
+  "s VERIFIED",
+  "CaDiCaL UNSAT"
+ ],
+ [
+  8223,
+  "50d4d46c9a538fb1c2e0c6c74b5309243dd961f9c79c12d9a4a9fd70b245c0fe",
+  "af30760b632b798cdfb56b47eb24d12498de6660c485eb602c6e8b3477956170",
+  "s VERIFIED",
+  "CaDiCaL UNSAT"
+ ],
+ [
+  8239,
+  "bb74348a5bc7c3e4b6a471f68d5213af4accf20a192109f93589088d6672fc61",
+  "ffe9aaeaa2a2d5048174df0b80599ef0197ec024c4b051bc9860cff58ef7f9f3",
+  "s VERIFIED",
+  "CaDiCaL UNSAT"
+ ],
+ [
+  8463,
+  "1939b649756dbd85eb133219f9b5f37a321a111affeecb35ac32dc97c5c49bb4",
+  "ffe9aaeaa2a2d5048174df0b80599ef0197ec024c4b051bc9860cff58ef7f9f3",
+  "s VERIFIED",
+  "CaDiCaL UNSAT"
+ ],
+ [
+  8775,
+  "4034904c0cc52a4b92a12ab43fdac1679d3c362cae0d1007485593a3b2913734",
+  "ffe9aaeaa2a2d5048174df0b80599ef0197ec024c4b051bc9860cff58ef7f9f3",
+  "s VERIFIED",
+  "CaDiCaL UNSAT"
+ ]
+]

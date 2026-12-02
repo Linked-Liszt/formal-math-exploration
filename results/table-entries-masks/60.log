@@ -1,0 +1,129 @@
+60.18.0 cross sum impossible
+60.18.1 cross sum impossible
+60.18.2 cross sum impossible
+60.18.3 cross sum impossible
+60.18.4 cross sum impossible
+60.18.5 cross sum impossible
+60.18.6 cross sum impossible
+60.18.7 exhaust A=8708 B=1820910 targets=364 pairs=32366
+60.18.8 exhaust A=24938 B=1001603 targets=1 pairs=0
+60.18.9 within sum impossible
+60.19.0 cross sum impossible
+60.19.1 cross sum impossible
+60.19.2 cross sum impossible
+60.19.3 cross sum impossible
+60.19.4 cross sum impossible
+60.19.5 cross sum impossible
+60.19.6 within sum impossible
+60.19.7 exhaust A=8708 B=2883289 targets=1 pairs=58
+60.19.8 exhaust A=24938 B=1820910 targets=1001 pairs=139514
+60.19.9 exhaust A=60275 B=1001603 targets=3003 pairs=449326
+60.20.0 cross sum impossible
+60.20.1 cross sum impossible
+60.20.2 cross sum impossible
+60.20.3 cross sum impossible
+60.20.4 cross sum impossible
+60.20.5 cross sum impossible
+60.20.6 cross sum impossible
+60.20.7 exhaust A=8708 B=3991995 targets=91 pairs=8164
+60.20.8 FOUND 0 1 2 4 5 6 9 15 16 17 22 24 27 30 33 41 43 47 53 57
+60.21.0 cross sum impossible
+60.21.1 cross sum impossible
+60.21.2 cross sum impossible
+60.21.3 cross sum impossible
+60.21.4 cross sum impossible
+60.21.5 cross sum impossible
+60.21.6 cross sum impossible
+60.21.7 cross sum impossible
+60.21.8 cross sum impossible
+60.21.9 exhaust A=60275 B=2883289 targets=1 pairs=378
+60.21.10 within sum impossible
+60.22.0 cross sum impossible
+60.22.1 cross sum impossible
+60.22.2 cross sum impossible
+60.22.3 cross sum impossible
+60.22.4 cross sum impossible
+60.22.5 cross sum impossible
+60.22.6 cross sum impossible
+60.22.7 within sum impossible
+60.22.8 within sum impossible
+60.22.9 exhaust A=60275 B=3991995 targets=91 pairs=33602
+60.22.10 exhaust A=126502 B=2883289 targets=2002 pairs=597260
+60.22.11 cross sum impossible
+60.23.0 cross sum impossible
+60.23.1 cross sum impossible
+60.23.2 cross sum impossible
+60.23.3 cross sum impossible
+60.23.4 cross sum impossible
+60.23.5 cross sum impossible
+60.23.6 cross sum impossible
+60.23.7 cross sum impossible
+60.23.8 within sum impossible
+60.23.9 FOUND 0 1 3 4 5 6 7 10 12 18 19 20 21 25 28 29 31 33 38 41 45 49 55
+60.24.0 cross sum impossible
+60.24.1 cross sum impossible
+60.24.2 cross sum impossible
+60.24.3 cross sum impossible
+60.24.4 cross sum impossible
+60.24.5 cross sum impossible
+60.24.6 cross sum impossible
+60.24.7 cross sum impossible
+60.24.8 cross sum impossible
+60.24.9 exhaust A=60275 B=5170604 targets=1001 pairs=340684
+60.24.10 FOUND 0 2 4 6 7 9 12 13 14 15 18 19 27 28 29 30 33 36 37 41 47 49 53 57
+60.25.0 cross sum impossible
+60.25.1 cross sum impossible
+60.25.2 cross sum impossible
+60.25.3 cross sum impossible
+60.25.4 cross sum impossible
+60.25.5 cross sum impossible
+60.25.6 cross sum impossible
+60.25.7 cross sum impossible
+60.25.8 cross sum impossible
+60.25.9 cross sum impossible
+60.25.10 exhaust A=126502 B=5170604 targets=2002 pairs=951646
+60.25.11 exhaust A=229010 B=4847637 targets=14 pairs=13440
+60.25.12 within sum impossible
+60.27.0 cross sum impossible
+60.27.1 cross sum impossible
+60.27.2 cross sum impossible
+60.27.3 cross sum impossible
+60.27.4 cross sum impossible
+60.27.5 cross sum impossible
+60.27.6 cross sum impossible
+60.27.7 cross sum impossible
+60.27.8 cross sum impossible
+60.27.9 cross sum impossible
+60.27.10 within sum impossible
+60.27.11 within sum impossible
+60.27.12 exhaust A=362696 B=5170604 targets=364 pairs=300754
+60.27.13 cross sum impossible
+60.28.0 cross sum impossible
+60.28.1 cross sum impossible
+60.28.2 cross sum impossible
+60.28.3 cross sum impossible
+60.28.4 cross sum impossible
+60.28.5 cross sum impossible
+60.28.6 cross sum impossible
+60.28.7 cross sum impossible
+60.28.8 cross sum impossible
+60.28.9 cross sum impossible
+60.28.10 within sum impossible
+60.28.11 within sum impossible
+60.28.12 exhaust A=362696 B=4847637 targets=91 pairs=98906
+60.28.13 exhaust A=501151 B=5170604 targets=2002 pairs=1505028
+60.28.14 cross sum impossible
+60.30.0 cross sum impossible
+60.30.1 cross sum impossible
+60.30.2 cross sum impossible
+60.30.3 cross sum impossible
+60.30.4 cross sum impossible
+60.30.5 cross sum impossible
+60.30.6 cross sum impossible
+60.30.7 cross sum impossible
+60.30.8 cross sum impossible
+60.30.9 cross sum impossible
+60.30.10 cross sum impossible
+60.30.11 cross sum impossible
+60.30.12 within sum impossible
+60.30.13 FOUND 0 1 2 10 11 12 13 16 17 18 19 21 22 24 25 26 27 30 31 34 37 38 39 41 44 49 51 53 55 57

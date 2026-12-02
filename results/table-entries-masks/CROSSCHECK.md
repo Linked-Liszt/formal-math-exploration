@@ -1,0 +1,161 @@
+# Referee verdict — confirmed with corrections
+
+Reviewed 2026-11-30. The comparator for the mask census is **Figure 1 of Gordon's arXiv v3**. I independently verified the 30 affirmative masks, exhausted all 41 negative cells, and recounted both enumerations through the requested sizes.
+
+| Claim | Grade | Public statement |
+|---|---|---|
+| 1. Cyclic masks | Confirmed with a priority correction | The 30 witnesses and 41 exclusions account for all 71 additional hatches under the stated bookkeeping. Together with the earlier decisions, all 94 hatched cells in Gordon's v3 figure have answers. At least one of the 30 positive parameters was already tabulated. The minimum off-origin overlap peak at weight 20 and period 56 is eight, proved in Lean. |
+| 2. Orthogonal matrices | Confirmed | A344674(13) = 9 over the binary field, with both attainment and the universal upper bound proved in Lean. |
+| 3. Total support | Confirmed | Independent row and column permutations give exactly 13,030,586 total-support types at order seven. |
+| 4. Optical codes | Confirmed | There are 14,019,989 optimal (71,4,2,1) classes, of which 1,910,910 are perfect. Exactly one perfect (47,4,2,1) class is absent from the identified author archive. The corrected length-47 counts are 12,215 / 1,278. |
+
+**Priority correction.** At least one of the 30 affirmative entries was already settled decades before Gordon. At q=61, the Lempel–Cohn–Eastman construction gives a balanced binary sequence of length 60 with signed sidelobes 0 and −4. The translation to supports is R(s)=60−4·30+4C(s), so C(s) is 14 or 15. The total 30·29 forces exactly fifteen 14s. ELEDIA explicitly tabulates **(60,30,14,15)** and credits Arasu et al., Theorem 4. Thus the submission accounts for 71 remaining *figure entries* relative to its two comparators; at most 70 of these could be previously unresolved mathematical questions. I make no priority claim for those 70. [Lempel–Cohn–Eastman, 1977](https://research.ibm.com/publications/a-class-of-balanced-binary-sequences-with-optimal-autocorrelation-properties) · [ELEDIA parameter table](https://www.eledia.org/eledia-unitn/1d-almost-difference-sets-with-n/)
+
+I constructed the old example directly: use exponents j modulo 60 for which 1+2^j is a quadratic nonresidue modulo 61. Two generates the multiplicative group; zero is excluded from the nonresidues. The resulting 30-site set had exactly the stated histogram. The submitted weight-30 list is outside its affine orbit even after complementation. This comparison distinguishes the two particular masks. Priority for the submitted mask remains undetermined.
+
+## Which cells?
+
+Gordon's nonzero lag count is the number of ordered pairs in a cyclic subset with prescribed difference. If `divmod(k(k−1),v−1) = (L,r)`, each cell in the 71 requires **t = v−1−r** lags of multiplicity **λ = L** and **r** of multiplicity **L+1**. All 71 have positive counts at both levels. Summing the lags proves that requiring the two bounds at every lag suffices. Each lag and its negative have equal counts. The figure's inset number is min(t,r). Complementation shifts every nonzero count by v−2k. The peak here is an overlap of two binary supports. A signed ±1 sequence, a normalized correlation, or the largest absolute value of a signed sidelobe would give different numbers. [Gordon, definitions and Fig. 1](https://arxiv.org/html/2408.16721v3#S4.F1)
+
+I read the caption and located the rectangle following each numbered hatch in the figure SVG. The axes are weight horizontally and period vertically. The 94 hatches record where Gordon's computation timed out. Five decisions belong to the earlier local review. The Machina paper gives witnesses at 18 other cells, including the Paley case at (61,30), with **two** concrete sets for that cell. Subtraction of these disjoint lists leaves 71. The table below, together with the formula above, specifies every parameter tuple; the entries are weights. [Earlier referee report](../cyclic-masks-and-correlations/CROSSCHECK.md) · [Machina Table 1 and Appendix A](https://lean.up.railway.app/papers/ads61-v1.pdf)
+
+| v | Earlier decisions on hatched cells | Affirmative here | Negative here |
+|---|---|---|---|
+|54|21, 27| | |
+|55|24, 25, 26| | |
+|56| |21, 22|20, 23, 24, 25, 26, 27, 28|
+|57|27|21, 22, 25, 26|19, 20, 23, 24|
+|58|28, 29|18, 20, 21, 24, 25, 26, 27|22, 23|
+|59| |18, 20, 24, 25|19, 21, 22, 23, 26, 27, 28|
+|60|29|20, 23, 24, 30|18, 19, 21, 22, 25, 27, 28|
+|61|22, 28, 30|19, 20, 23, 27, 29|18, 24, 26|
+|62|19, 23, 27, 28, 29|22, 26, 30|20, 21, 24, 25, 31|
+|63|19, 21, 24, 25, 26, 27|22|18, 20, 23, 28, 29, 30|
+
+The latest version listed by arXiv was v3, 11 April 2025. Gordon lists the journal publication in IEEE Transactions on Information Theory 71, 5737–5743. The publisher landing page did not expose its figure for a separate comparison. Searches by title, author, cyclic ADS tables, subsequent papers, corrections, and formal results found the Machina update and no superseding complete figure. I relied on the earlier referee for the five exclusions at periods 54 and 55. The best-defined literal remainder after also crediting ELEDIA is 70 cells outside these particular lists. Additional older constructions or obstructions could further reduce the number of historically new decisions. [Version history](https://arxiv.org/abs/2408.16721) · [Author's bibliography](https://dmgordon.org/publications/) · [Journal record](https://ieeexplore.ieee.org/document/10982284)
+
+## Lean and the sharp peak
+
+I checked the entire standalone [Check.lean](Check.lean) with the pinned toolchain under a 5900M memory limit and two Lean threads. All 35 printed declarations passed with axiom lists contained in propext, Classical.choice and Quot.sound.
+
+| Lines | Statement audit |
+|---|---|
+| 1–17 | A row has 13 possible positions. The Gram predicate uses intersection cardinality modulo two and indexes both Gram coordinates. The circulant rows use subtraction in Fin 13. The concrete proof checks the diagonal, every off-diagonal entry, and all row weights. |
+| 18–78 | The contradiction assumes every row has weight above nine. A diagonal Gram entry forces odd weight. A full row would have odd intersection with another row, so all weights are eleven. Complementation is injective on this family since equal rows contradict off-diagonal orthogonality. The disjoint-complements calculation forces the original union to be full and its intersection to have odd size. Erdős–Ko–Rado on thirteen distinct intersecting pairs gives at most twelve. Both nonemptiness and the family size are justified. |
+| 80–126 | The matrix type has entries in ZMod 2. Summing both binary values proves the Gram entry identity. Elementwise comparison proves both implications of the Gram predicate. The explicit matrix realizes the supports used above. The upper bound ranges over every matrix satisfying the literal Gram identity. For a square matrix over a field this is equivalent to having transpose as inverse. |
+| 127–142, 246–384 (mask declarations) | List length, distinctness, and site range give an actual k-subset. Every nonzero element of Fin v is tested, with modular addition and ordinary integer counts. The total ordered-pair identity gives the exact multiplicities omitted from the Lean syntax. |
+| Four, mask56_20_peak, mask56_20_attains | Differences are computed in ZMod 56, and reduction modulo four is a ring homomorphism. The two partitions of the same ordered-pair set give the population identity. Zero lag equals the size of D. The budget at residue zero includes that diagonal exactly once. The truncated Nat subtraction in no_populations is guarded by the total, and is instantiated with the actual fourth population. The lower bound quantifies over all 20-subsets and yields a nonzero lag. A separate explicit subset has every nonzero lag at most eight. |
+| 386–400 | The five lists have four distinct sites apiece. All ordered word pairs and all shifts are tested, including shift zero between distinct words, and every nonzero lag occurs. This theorem certifies the exhibited perfect code. Archive absence and orbit counts require separate evidence. |
+
+For the peak there is a quick manual check. With populations a,b,c,d modulo four, put A=a+c, B=b+d. If every off-origin overlap were at most seven then A+B=20, AB≤98, and A²+B²≤209. Thus the even difference A−B has square between 8 and 18 and must have absolute value four. Now A²+B²=208. The class-two sum 2(ac+bd) is even, at most 98 and at least 208−111, so equals 98. Consequently (a−c)²+(b−d)²=12, impossible modulo four after dividing both even summands' roots by two. Removing site 53 from the weight-21 witness attains eight. For Gordon's cell the low/high histogram would have to be five sixes and fifty sevens.
+
+**The matrix claim is confirmed.** A344674 maximizes the minimum *row* weight; the entry's odd-weight and even-order constructions specify binary-field orthogonality. The formal upper bound applies even to matrices with unequal row weights. The complement of the translates of {0,1,3,9} attains nine since each distinct pair of four-sets meets once. The listed OEIS terms stop at order 12. The entry’s incidental strict inequality for odd orders has the exception n=1, visible in its own term list. The order-13 proof is independent of that comment. [OEIS definition](https://oeis.org/A344674) · [OEIS source record](https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A344/A344674.seq)
+
+## Why the exclusions cover the search space
+
+* **Even periods.** Sort parity-row weights by a translation. The odd differences sum to 2ab, and the nonzero even differences sum to a(a−1)+b(b−1). Choose the lower or upper integer at every unsigned within-row lag, counting the self-inverse one once and requiring an even overlap there. Every unit on the row group lifts to an odd unit modulo the full period, and the even translations act transitively on row origins. Only the first row may be reduced by all affine maps. A necklace for the other row must be tried at every relative rotation. The two cross terms have offsets differing by one in natural parity coordinates. The production code uses exactly these offsets. At n≤31 its unsigned row masks suffice, and the largest packed target is below 17^15 < 2^64. Subtracting radix keys preserves every valid hit; the digitwise and final shift checks deal with borrowing.
+* **Three rows.** Order the three row weights using cyclic permutation and reflection of the residues modulo three. Their internal unordered-pair sum determines the number of high lag pairs among multiples of three. The sum of the differences in residue one is ab+bc+ca. At 57 CRT permits any affine transformation on the first row while fixing the three residue classes. At 63 use only multipliers equal to one modulo three, with shifts by multiples of three. The submitted row generator lifts precisely these symmetries and restores both other row translations. A true triple matches its packed target by addition, and every proposed solution also passes direct lag tests. Splitting first-row indices modulo eight partitions the search. For (63,30) no population triple passes even the pair-sum test.
+* **Prime periods.** For p=59,61, doubling runs through all nonzero residues, with 2^h=−1 modulo p for h=(p−1)/2. The projection of a binary word onto the nontrivial cyclotomic component is two-to-one, with its weight parity distinguishing the two lifts. Reversal there is the 2^h power. In a nonzero norm fiber the unique symmetric square root of the symmetric target times the kernel of the norm gives all candidates. A generator is tested against every prime divisor of 2^h+1. The order-p subgroup accounts for translations. With the symmetric root, reversal acts on the exponent quotient by negation, so keeping indices through the midpoint suffices. The zero fiber has just zero in the field. A unit can move any exceptional unsigned lag to 1. Taking the least anchored multiplier image in each orbit and then enumerating all corresponding norm cosets covers every word. Every survivor is checked in integer arithmetic. Unsuccessful annealing has no evidentiary role.
+
+## Positive and negative search controls
+
+Figure 1 gives existence flags and generally supplies no specimen or number of equivalence classes per gray cell. I defined the comparable published control range as **every gray cell with 56≤v≤63 and k≥14**. That is 25 cells. I compiled the submitted solvers afresh. Each had to return an actual set that passed my own histogram checker. I also requested one published empty control at each period. All eight were exhausted. [Control driver](crosscheck/blind.py)
+
+| Period | Published affirmative weights recovered | Published negative weight exhausted |
+|---:|---|---:|
+| 56 | 14, 16, 17, 18, 19 | 15 |
+| 57 | 14, 15, 16, 18, 28 | 17 |
+| 58 | 15, 16 | 17 |
+| 59 | 15, 17, 29 | 16 |
+| 60 | 15, 16, 17 | 14 |
+| 61 | 15, 17 | 16 |
+| 62 | 15, 17 | 18 |
+| 63 | 15, 17, 31 | 14 |
+
+At (59,15), (59,17), (61,15) and (61,17), the first 50 canonical patterns did not produce a solution. I used the submitted swap search to discover a suitable target pattern, normalized its unsigned lag orbit and ran the unmodified norm solver on that pattern. The other gray-cell controls did not need a supplied profile. For the empty controls at 59 and 61 the norm solver covered all 819 and one patterns respectively. No failed discovery run was used to exclude a cell.
+
+**Recovering the actual known sets.** Getting one set in a positive cell could conceal an orbit-pruning bug that loses other sets. I therefore tested **every one of the 19 explicitly printed Machina Appendix A sets**, including both examples at (61,30). I independently checked each exact histogram, and built a scratch-only observer for each production solver. The final acceptance predicate was strengthened to require an affine image of that specific published set. For composite periods I restricted the work to its sorted weight split and first-row images, leaving orbit generation, profiles, joins, and orientation restoration in place. At 61 I supplied the normalized exceptional-lag pattern and left the norm-fiber traversal intact. All 19 returned the specified affine orbit. I also recovered both field-derived SLCE controls (58,29) and (60,30), the Paley difference set at (59,29), and the quartic residues at (61,15) with the same observers. ELEDIA's 60-site download returned HTTP 401; I generated that example from the theorem. These are targeted recovery tests. The 25 gray-cell runs above test discovery without a target set. [Recovery code](crosscheck/controls.py) · [Source Appendix A](https://lean.up.railway.app/papers/ads61-v1.pdf)
+
+For the new affirmative claims I took the actual lists from the Lean declarations, recomputed every translate intersection as a set intersection, sorted the counts, and compared with the complete required histogram including multiplicities. All 30 passed, the duplicate-site control failed, and an interval of the correct weight failed. Independently decoding the SVG and reconciling both answer columns with the prior decisions found no missing or overlapping cell. The fresh v3 HTML SHA-256 was `48d501f4b25b983c2f8136fcee75f5074562912726d2db5537c36f050f0c5070`. [Histogram and reconciliation code](crosscheck/audit.py)
+
+## Independent exclusion runs
+
+**I independently re-ran all 41 exclusions**, i.e. every weight in the “Negative here” column above. The 31 composite-period runs used my two- and three-row implementations. The ten prime-period runs used my own cyclotomic field implementation. This covers the largest period (all six exclusions at 63), largest weight (62,31), the closely adjacent positive/negative cells (for example 56,22/23, 58,21/22, 62,30/31 and 63,21/22/23), and the widest prime target, (59,23). No exclusion depends solely on a partial run, a timed-out search, or checking the author's log.
+
+The even-period referee search generates necklaces by the binary prenecklace recursion: append the bit one period back, retaining the current period, or append a larger bit and reset the candidate period to the prefix length. At full length retain periods dividing the row length. Among these necklaces I test first-row affine minimality directly. Larger-row profiles go in a sorted array, and a filter and binary search find all rows with a required complementary key. For each matching row **all** relative translations get a full-period lag test. For three rows I use the natural coordinates 3i+j even at 57, a first row minimized under lifts fixing the residue classes, and six-bit lanes for the multiple-of-three correlations. The sum of three row overlaps in one lane is bounded by k≤31, so a matching packed sum cannot carry. All two independent relative offsets and the remaining integer lags are tested. [Two-row code](crosscheck/even.cpp) · [Three-row code](crosscheck/triple.cpp)
+
+For prime periods the independent implementation represents a field element by its degree <p−1 polynomial modulo 1+x+⋯+x^(p−1), with ordinary field identity 1. The two full-period binary lifts differ by the all-ones word. The scalar solver checks both orientations of every translation coset. It reproduced (59,19), (59,22), (59,27), (59,28) and (61,18) in full, using respectively 126, 1, 126, 1 and 136 exceptional-pattern orbits. It rediscovered the known (59,29) difference set and excluded the known-empty (61,16) control. It also tested a dispersed sample of **53, 145, 16, 155, 38** complete pattern fibers in (59,21), (59,23), (59,26), (61,24), (61,26) respectively. Those latter runs alone are partial. [Scalar implementation](crosscheck/prime.cpp)
+
+For the five wide searches I generated necklaces of *discrete logarithms* of unsigned lags (generator 2 modulo sign), converted to numeric lag labels and sorted their least anchored images. Every byte in the five resulting lists matched the production pattern files, and the number in each list matched Burnside. My batched field solver tests all translation cosets up to reversal. In blocks of 16,384 it multiplies a moving root by a short cached list of powers of a freshly generated norm-one generator. Weight screens both lifts. Hamming distance to a cyclic shift is identical under complementation, and equals twice k minus twice the required overlap. This gives independently specified lag-one and lag-two screens before complete integer validation. The batched path recovered valid sets on the lag profiles of all nine submitted prime witnesses. Disjoint windows of at most 512 patterns have their own completion records. [Pattern generator](crosscheck/patterns.cpp) · [Field kernel](crosscheck/fibers.cpp) · [Coverage driver](crosscheck/fibers.py)
+
+| Wide prime cell | Complete exceptional-pattern orbits exhausted independently | ADS |
+|---|---:|---:|
+| (59,21) | 53,820 | 0 |
+| (59,23) | 148,005 | 0 |
+| (59,26) | 16,380 | 0 |
+| (61,24) | 19,811 | 0 |
+| (61,26) | 4,751 | 0 |
+
+## Total-support matrices
+
+**A326343(7) = 13,030,586 is confirmed by a full recount.** The sequence excludes the zero matrix and requires every one to lie on a positive permutation diagonal. Permuting the rows and columns independently preserves the two vertex colors. Interchanging the two sides is outside this equivalence. [OEIS A326343](https://oeis.org/A326343)
+
+I generated **all** bicolored graphs with minimum degree one, including disconnected graphs. My filter first finds one perfect matching by augmenting paths. Contract its edges and direct each remaining row-to-column edge toward the matched row owning that column. An edge outside the matching can occur in another perfect matching exactly when it belongs to an alternating cycle: exchanging around the cycle gives sufficiency, and the symmetric difference of two perfect matchings proves necessity. Thus every edge extends precisely when the contracted reachability relation is symmetric. I tested this by transitive closure, including all disconnected components in the same pass. This independently tests the submission's strict-Hall filter, connectedness restriction and multiset reassembly. Both enumerations use nauty's color-preserving graph generator. [Independent filter](crosscheck/support.cpp) · [Driver](crosscheck/support.sh) · [nauty user guide, genbg](https://users.cecs.anu.edu.au/~bdm/nauty/nug28.pdf)
+
+| Order | All candidates with no isolated vertex | With total support |
+|---:|---:|---:|
+| 1 | 1 | 1 |
+| 2 | 3 | 2 |
+| 3 | 17 | 6 |
+| 4 | 179 | 42 |
+| 5 | 3,835 | 894 |
+| 6 | 200,082 | 62,350 |
+| 7 | 29,610,804 | **13,030,586** |
+
+I also calculated all seven candidate-universe sizes by Burnside, independently of genbg. For a fixed row and column permutation, surviving row and column cycles of lengths a,b contribute gcd(a,b) free binary cell orbits. Inclusion–exclusion over whole cycles required to be isolated removes every zero row and column. Summing with the permutation cycle-type multiplicities gives the middle column exactly. Unique decomposition into balanced matched components then gives 63,342 disconnected types at seven from the smaller counts, leaving 12,967,244 connected. [Burnside check](crosscheck/universe.py)
+
+In the submission the strict Hall inequality is necessary within a connected component because a tight proper row subset would leave an incident outside edge unusable. Deleting the ends of an arbitrary edge proves the converse by Hall. Thus nontrivial components have minimum degree two; the singleton is accounted for separately. Its orbit-mass check counts a row permutation only when it preserves the multiset of column masks, then counts the possible lifts on repeated columns. My independent total above uses neither those stabilizer orders nor the published labeled count. [Labeled companion sequence](https://oeis.org/A326342)
+
+## Optical codes
+
+**Length 71 confirmed by a full independent recount.** The source's object is an unordered family of translation classes of four-sets. Within a word each directed nonzero difference may occur twice, and between words the directed difference supports must be disjoint. At prime length, design isomorphism and the common-unit quotient give the same answer. Indeed, the translation subgroup in the design automorphism group is Sylow since the prime divides the factorial of the number of sites only once. Compose a design isomorphism with a target automorphism to align the translation subgroups. A permutation normalizing the translations is affine. The common translation disappears in the word quotient. Thus independent reflection or independent multiplication of each word would be an incorrect equivalence. The groups and constraints are also those of the paper's Definitions 1–2. [Baicheva–Topalova, §§2–4 and Table 1](https://www.moi.math.bas.bg/~tsonka/PubOOCv421.pdf)
+
+I enumerated the words with zero coordinate sum by choosing their smallest three sites; the fourth is determined. This gives exactly one translate per class since four is invertible. For each order in the unit group I built the word cycles, discarding cycles with internal support conflicts. Distinct cycles using the same colors contribute their multiplicity. All valid words at 71 use at least four unsigned colors. Hence eight words are optimal, and there are at most three unused colors. A usable cycle of l words occupies between 4l and 4l+3 colors, so its mask determines l. [Word and multiplier enumeration](crosscheck/optical.py)
+
+My recursion on a free color set F counts both optimal-size packings and those which cover F exactly. The least free color has two possible fates. It can be omitted if |F| mod 4 is positive, in which case only the all-codes count increases. Or it can belong to a unique compatible cycle whose excess over four times its length fits the remaining slack. Removing that mask reduces the requested word count by precisely the cycle length. I used this single traversal with optional holes throughout, independently of the submission's exact-cover queries, hole-orbit list, and one-/two-word terminal table. The raw counts are as follows. [Packing recursion](crosscheck/packing.cpp)
+
+| 71, fixed by | All | Perfect |
+|---|---:|---:|
+| Identity | 935,257,400 | 133,763,700 |
+| Inversion | 46,141,830 | 0 |
+| Each of the other 68 units | 0 | 0 |
+| **Unit orbits** | **14,019,989** | **1,910,910** |
+
+There is a direct overflow check for the largest identity run. Each color meets 72, 310 and 1,860 single words with 4, 5 and 6 colors respectively (multiply each total number of words by its support size and divide by 35). To bound the all-count for n free colors, start B(0)…B(3)=1, add B(n−1) if there is slack and sum these three incidence bounds times B(n−j) over admissible j. Even this overcount gives B(35)=13,682,087,395,747,430,400 < 2^64 and bounds all smaller entries. Inversion-fixed codes are a subset of the identity packings. Other units have no invariant eight-word code since a prime divisor 5 or 7 of their order acts freely on centered words. Inversion fixes only individually symmetric words in a compatible code, as a word and its inverse have identical difference support. Eight such four-color words leave three holes. These facts explain both zero columns.
+
+My controls at 67 and 73 gave respectively **59,871 / 24,721** and **17,021 / 17,021** (all / perfect), the source's published values. At 47 the independent calculation gave **12,215 / 1,278**, including identity-fixed counts 525,619 / 58,788 and inversion-fixed counts 36,271 / 0. The order-71 source values are lower bounds, 6,116,889 / 744,092. I found no later exact classification for these parameters. The later correction for (v,4,1) concerns a different within-word bound. [Original table](https://www.moi.math.bas.bg/~tsonka/PubOOCv421.pdf) · [Later CPCW paper](https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2419&wshow=paper)
+
+I also recounted the earlier prime lengths in Table 1. At 17, 19, 23, 29, 31, 37, 41, 43, 53 and 59 the respective (all, perfect) pairs were (1,1), (1,0), (19,0), (21,0), (119,0), (155,13), (3,3), (107,30), (15030, 4020) and (7932, 3291). All agree. The composite-length rows were outside my prime-degree recount. Length 61 required a separate archive check, described below.
+
+The archive linked under **(v,4,2,1)** is Optical.rar. Its length-47 member ends with C12214 and a footer explicitly reporting 12,214 optimal codes; the paper separately reports 1,277 perfect. I fetched bytes 15,383,322–15,458,023 inclusive from the live 105,669,956-byte archive, checked the RAR member name, decompressed its payload with libarchive, and obtained SHA-256 `d3e34a6244d5007c4e5dd50eb2ca27d24846757d7449022aa5eb07d49184e31a` for oc47.txt. The five triples per record have an implicit zero in each word. My archive checker canonicalizes a translated word by the least **rotation** of its four cyclic gaps, and a code by sorting those tuples for each common unit and minimizing. This handles word order, independent shifts and common multipliers, including common inversion. [Authors' data directory](https://www.moi.math.bas.bg/moiuser/~data/Results/NonlinearCodes/OpticalOrth.html) · [Archive](https://www.moi.math.bas.bg/moiuser/~tsonka/Optical.rar) · [Independent archive checker](crosscheck/audit.py)
+
+All 12,214 numbered archive records were distinct under this equivalence, valid, and 1,277 were perfect. The words {1,2,15,29}, {1,11,36,46}, {2,8,40,44}, {4,22,25,43}, {8,15,32,39} had a new canonical form and covered all 46 nonzero differences. Together with the independent complete count this proves **exactly one** class is absent, and identifies it. The defensible public correction is to the authors' length-47 archive and Table 1 count for (47,4,2,1). I did not infer a cause for the omission.
+
+### Additional discrepancy at length 61
+
+The independent packing program returned **122,594 classes, 29,935 perfect**, eight above the published counts in both columns. The identity fixed 6,729,585 codes, 1,795,740 perfect. A unit of order 2 fixed 620,805 / 0, each of the two units of order 3 fixed 180 / 180, and each of the two units of order 4 fixed 2,445 / 0. Every other unit fixed zero. Burnside gives the displayed totals. I repeated this unexpected control with the submission's exact-hole engine at 61 and obtained the same two answers with zero remainders. [Independent packing](crosscheck/optical.py) · [Second count](crosscheck/cross61.py) · [Published Table 1](https://www.moi.math.bas.bg/~tsonka/PubOOCv421.pdf)
+
+I fetched and decompressed the archive member oc61.txt (compressed header and payload at bytes 19,955,008–20,861,841, SHA-256 of text `b8507a23c744e4b3a6a5eb7f92b4c25bd1e34f011ce52142632402dcdd481af8`). Its numbering restarts after C1580. The initial 1,580 records exactly duplicate the first 1,580 records of the subsequent C1–C122586 block. The footer says 122,586. After removing that repeated prefix, I checked every word and every common-unit canonical form. The archive contains **122,586 distinct valid classes, 29,927 perfect**. These counts and the two independent totals imply eight absent classes, all perfect. I did not identify the eight individual orbits. The length-47 comparison above does identify its single missing orbit. [Authors' archive](https://www.moi.math.bas.bg/moiuser/~tsonka/Optical.rar) · [Archive checker, optional fourth input oc61.txt](crosscheck/audit.py)
+
+## Implementation and reproduction notes
+
+The main [referee driver](crosscheck/recount.sh) takes a fresh scratch directory. From repository root use `lean/capped.sh -m 5900M bash results/table-entries-masks/crosscheck/recount.sh .scratch/table-entries-masks/fresh-referee`. It requires a C++20 compiler, Python, nauty genbg (set GENBG if needed), and an x86 CPU supporting the vector carryless multiply and population count used in the wide prime runs. The support generator and filter form a two-process pipeline. The prime driver uses up to three workers for disjoint ranges. The other searches are serial.
+
+The source-dependent checks are separate. Pass v3 HTML, extracted oc47.txt and Machina API JSON to [audit.py](crosscheck/audit.py) in that order. [blind.py](crosscheck/blind.py) takes the scratch directory and v3 HTML. [controls.py](crosscheck/controls.py) takes the scratch directory and text extracted from Machina's paper with `pdftotext -layout`. The production files are read-only throughout. The last driver compiles instrumented copies in scratch. My Lean command from lean/ was `./capped.sh -m 5900M lake env lean -j 2 ../results/table-entries-masks/Check.lean`.
+
+Other corrections and limits on inference:
+
+* README's “extended period-54 search” refers to the period-54 **method** applied at 56. The row lengths are 28. The figure has an *existence* cell at each pair, so even complete coverage does not classify all inequivalent masks at those parameters.
+* PROOF's optical section says “three tested odd primes” although the final package includes four lengths. Definition 1 of the optical paper explicitly preserves the collections of translates word by word. The prime-degree Sylow argument even suffices starting from an isomorphism of the whole developed design. The cardinality bound is attained because the count of eight-word codes is positive; the single-word support lower bound alone only gives an upper bound of eight.
+* A zero exit from the submitted numerical replay is insufficient by itself for some comparisons. For example, the numbered even/three groups discard the returned existence Boolean, and the support group prints counts without comparing them to the distributed report. The fast verifier mainly reads the **distributed** logs, not new scratch outputs. Inspect or compare regenerated results. Some submitted replay groups request four workers. The referee drivers enforced the smaller limit in this assignment.
+* The README's opening Lean label applies to the stated finite witnesses, the sharp peak and the matrix result. The universality of the other mask exclusions, the graph and optical orbit counts, and absence from the archive are exact computational conclusions. This review has not formalized those programs in Lean.

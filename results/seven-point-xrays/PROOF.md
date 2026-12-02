@@ -1,0 +1,77 @@
+# Vertex switches for finite point sources
+
+## A certificate independent of elliptic curves
+
+Let $R,B,P$ be three lists of distinct integer points, pairwise disjoint. Write $Q=\operatorname{conv}(R\cup B)$. Suppose every point of $R\cup B$ is a vertex of $Q$, and, for every $p\in P$, the multisets of lines $pr$ and $pb$ for $r\in R,b\in B$ are equal. Define
+$$
+ F=$Q\cap\mathbb Z^2$\setminus B,\qquad G=$Q\cap\mathbb Z^2$\setminus R.
+$$
+These formulas specify the entire two specimens, even in examples where listing all common sites would be infeasible. Each removed vertex is exposed by a linear functional with a strict maximum there, so cannot belong to the convex hull of the retained sites. The hull stays in $Q$, and every other lattice point of $Q$ was retained. This proves lattice convexity, including on edges. The specimens are distinct. On each line through each source, the common lattice sites contribute the same count. The remaining counts agree by hypothesis. The same argument works for rays given equality of the ray multisets. If every vertex has the same strict determinant sign against a fixed joining line, the whole closed polygon lies in that open half-plane.
+
+For the three primary certificates, the standalone Lean file checks the following integer facts by kernel reduction.
+
+1. The source and color lists have the advertised sizes and contain distinct points. The cyclic list is a permutation of the combined colors.
+2. Every oriented edge of that cyclic list has all remaining vertices strictly to its left. Thus these are supporting edges of the convex hull and every listed point is extreme.
+3. Every source pair has all vertices strictly on one side. Every other source is off the pair's line.
+4. At each source, count collinear vertices of each color on the line through each listed vertex. All counts match. A line through none of the vertices has zero switched contribution.
+
+This proves the geometric certificate for the explicit integers, with the argument above connecting it to the infinite-lattice statement. The Lean theorems formalize steps 1–4. The convex-hull and cancellation argument is on paper. In Python the first verifier computes primitive-direction histograms and an integer convex hull. A second test constructs the red-to-blue permutation from raw determinant zeros. A third builds supporting half-planes by testing every ordered pair, clips the complete polygon on each affected line, counts its integer sites, subtracts deleted vertices, and compares both specimens. It repeats this for closed oriented rays. In clipping, for primitive $u$ every lattice site on the line through integer $p$ is $p+ku$ for integer $k$. Each supporting inequality gives a lower or upper integer bound on $k$, or a constant test.
+
+## Every prescribed noncollinear lattice triple fails
+
+Take the three sources in order $(0,0),(1,0),(0,1)$ and the two color lists
+$R=((15,18),(40,45),(7,8))$ and $B=((10,12),(8,9),(105,120))$.
+The cyclic order of the six sites is certified in Check.lean. For a direct check, form the following slopes from each source, one per red site in the displayed order. The blue sites give the same multiset.
+
+| source | red slopes |
+|---|---|
+| $(0,0)$ | $6/5,9/8,8/7$ |
+| $(1,0)$ | $9/7,15/13,4/3$ |
+| $(0,1)$ | $17/15,11/10,1$ |
+
+As a check on common-site cancellation, both 87-site specimens give counts (1,4,14), (1,5,1) and (6,3,1) on the three rows of slopes above, in order. All sites have positive coordinates with $x+y>1$, so the three joining lines miss the hull. For any prescribed noncollinear lattice triple $p,q,r$, apply $z=(x,y)\mapsto p+x(q-p)+y(r-p)$. Its determinant is nonzero. It preserves incidences and convex position and takes the reference sources to the prescribed ones. The mapped vertices are integral even when the determinant has absolute value greater than one. Filling the *target* hull in the entire ambient lattice gives the required convex specimens. This point matters because mapping an already filled specimen can leave holes. The integer determinant transformation is also proved in Lean. In combination with the known collinear-triple theorem, every triple of distinct lattice sources admits a collision away from its joining lines.
+
+The discovery search used barycentric coordinates for the source triangle. In the projective chart $[u:v:1]$ the three pencils record the levels of $u,v,u/v$. Choose three nodes $(u_i,v_i)$ with common product $u_iv_i$. Take the six off-diagonal pairs $(u_i,v_j)$, coloring the two cyclic permutations differently. Every row, column and ratio pairs opposite colors. The search enforces integrality after returning to the affine lattice, and tests convex position. Only the displayed six points and the elementary affine transfer are needed for the theorem.
+
+## How to construct the lists
+
+Use a rational Weierstrass cubic $E$ with its usual identity at infinity. Let $H=\langle T\rangle$ have order $m$. Choose rational points $a,b$. Use the three cosets
+$$
+ R=a+H,\qquad B=b+H,\qquad P=-a-b+H.
+$$
+Assume these are distinct, all finite in a common affine chart, and the first two together are in strictly convex position. For $p=-a-b+kT$, pair $a+iT$ with $b+(-i-k)T$. The three sum to the identity, hence are collinear by the chord law. The index map is a permutation. Rational axis scalings clearing denominators make all sites integral. Fill the polygon *after* scaling. This proves the vertex-switch theorem above applies. Three different members of $c+H$ can only be collinear if $3c\in H$. The certificates test directly for collinearity. Taking the first two cosets on the bounded real oval of a smooth cubic with two real components is a way to find the needed convex position. None of the numerical exclusions depend on identifying a real component by approximation.
+
+The elliptic-curve incidence construction is classical dual 3-net geometry. The use here is to put the first two components in convex position over the rationals, then to fill their polygon with common lattice points. [Yuzvinsky, *Realization of finite Abelian groups by nets in the projective plane*](https://arxiv.org/abs/math/0305242)
+
+In the Weierstrass convention $y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6$, both flagship examples take $T=(0,0), b=3a$.
+
+| m | $(a_1,a_2,a_3,a_4,a_6)$ | $a$ |
+|---|---|---|
+| 7 | $(-55,-448,-448,0,0)$ | $(-224,-4704)$ |
+| 12 | $(359/320,663/6400,663/6400,0,0)$ | $(-663/4900,33813/1372000)$ |
+
+The generator adds rational points by intersecting their chord (the tangent for a double) with the cubic and negating the third intersection. It checks that $mT=O$ with distinct intermediate multiples. PARI/GP provided the initial points. Kubert–Tate parameters used by the discovery script are tabulated in Gezer, §2. [Gezer](https://imar.ro/journals/Mathematical_Reports/Pdfs/2022/4/16.pdf)
+
+## Sharp lower bound on the switching size
+
+Suppose the symmetric difference misses every source joining line. For any positive site $r$, each of its $m$ lines to the sources must contain a negative site. The lines are distinct and intersect only at $r$, hence the negative sites number at least $m$. Interchanging colors gives at least $m$ positive sites. At equality each pencil matches colors bijectively, every red–blue pair occurs exactly once across the pencils, and every such line has exactly one member of each of the three classes. This is a dual 3-net of order $m$. Conversely a rational dual 3-net with its first two components together in convex position gives the construction in the first section. The explicit generators attain $2m$ switched sites for $m=2,3,4,5,6,7,8,9,10,12$. Eleven sources follow by discarding one source of the order-twelve witness, without a sharpness assertion. The group construction supplies lower bounds on the number needed for guaranteed determination. A bound on rational torsion of elliptic curves supplies no upper bound on other switching mechanisms.
+
+## Finite search with sources anywhere
+
+Let $S=F\mathbin{\triangle} G$ for a collision. A source in $S$ is impossible: a generic line through it intersects no other specimen site, so the constant background from the source itself must match. Each line through a source contains an even number of points of $S$, half of each sign. If $S$ is collinear, any source off its line sees singleton differences. Thus all such sources must be on the support line. Conversely, any number of collinear sources off two distinct singletons on their line have a collision. One can add shared sites to obtain planar examples. If both specimens must avoid the source baseline this degenerate family disappears.
+
+If $S$ is noncollinear, every source lies on at least two distinct secants of $S$. Thus the intersections of all distinct box secants, retaining only finite integral intersections, cover **all** sources that can participate. There is no distance cutoff. The census represents secants as primitive integer equations and intersects by Cramer's rule. At an interior grid source it removes the source itself, keeping only rows with at least two sites. These rows are disjoint. Outside their union the difference vanishes.
+
+For two distinct candidate centers intersect the live site masks and reduce the line parity equations by Gaussian elimination over the two-element field. Each nonpivot coordinate gives a nullspace basis vector by ascending pivot back-substitution. Enumerate their binary span. For larger nullspaces do this after also imposing one later center. Every system of at least three centers has such an ordered prefix. For efficiency the order first compares a center's single-pencil nullity, then the least point in its orbit under the eight symmetries of the square, then the center itself. Transform the least occupied orbit to put one selected center at its representative. This preserves the box, incidence and integer convexity and ensures a representative can be taken as the first selected center. For each surviving noncollinear support, translate both coordinates to minimum zero and recompute its entire possible center list from its own secants, requiring even multiplicities and coverage of every site. This recovers any additional centers, including earlier ones in the ordering. Counts of retained records count generated representatives, with possible rotated or reflected duplicates.
+
+For each triple of possible centers, color the support by branching on a line's uncolored sites and assigning exactly enough red points to reach half its cardinality. Enforce these counts on all lines of the triple. Fix the first site red by color exchange. For every resulting coloring compute the complete set of actually balanced centers. Test convex realizability by monotone closure: hull-fill each color's current specimen, reject a forced opposite-color site, add the union of both fillings outside $S$ to both, and repeat to stability. Each forced site belongs to every realizing pair by convexity and equality off $S$. Conversely a stable consistent pair realizes the prescribed difference. Termination follows inside the finite box. This is also a necessary and sufficient criterion for any given signed switching component. Its least realization suffices for testing exterior or joining-line avoidance, since extra common sites cannot restore either property. For an integral source, exclusion from a convex lattice set is equivalent to exclusion from its real convex hull.
+
+The residual CNF checks all absent finite table cells. A disjunction chooses a support and a branch of $m$ compatible pencils. Global Boolean grids encode $F,G$, with an XOR variable per site. A chosen support fixes those XORs. On each chosen pencil block of $2r$ support sites, each $r+1$ subset must contain a site of each color. This enforces exactly $r$ of each. Forbidden sites are absent in both grids. A collision in a missing cell yields a satisfying assignment. If a weaker placement mode is already being refuted for the same support and source tuple, one branch suffices. The DRAT certificate covers this disjunction, conditional on the independent secant/nullspace generation; it does not certify the generation itself.
+
+The global convexity encoding has a direct separation proof. For each absent site $q$, all selected sites must be visible from $q$ in an open half-plane of directions. For a finite nonempty set this is strict point-versus-hull separation. In the angular order pick its first direction $v$ in that half-plane. Then all its directions lie in the half-open interval $[v,v+\pi)$. Conversely finitely many directions in that interval fit in an open half-plane. The generator tries every grid direction from $q$ as the first direction and disallows sites outside the chosen interval. An empty set satisfies every such selector. This covers lower-dimensional hulls as well. The fixed-source reference CNF compares counts by Boolean insertion sorting and equating the sorted bits. It also equates the two occupancy bits at an in-box source using the constant-background observation above.
+
+## Three-dimensional parallel control
+
+For a nonzero integer signed difference let $f$ be its finite Laurent generating polynomial. In a primitive direction $v$, zero line sums say the sum of coefficients on each coset of $\mathbb Z v$ vanishes. Extend $v$ to a unimodular basis; in those coordinates this is evaluation at first variable 1. Thus $X^v-1$ divides $f$. It is prime since the quotient is the Laurent ring on the free rank-two quotient lattice. Distinct unoriented primitive directions give nonassociate primes, so their product divides $f$. The width in each coordinate adds under multiplication (extreme coefficients multiply in an integral domain). Hence every specimen box of coordinate span $d$ needs $\sum_v |v_i|\le d$ for each coordinate in a collision. In seven directions with every three independent, at most two can have any specified coordinate zero. At $d=5$ this forces all coordinates in $\{-1,0,1\}$. The thirteen primitive sign representatives have no feasible seven-subset: see the exact determinant and width enumeration in tom3.py. This excludes all binary pairs in the $6\times6\times6$ cube, with directions unrestricted. At span six the program prints a feasible direction tuple; widths alone give no collision there. This argument is separate from the planar construction.
+
+At span six the same direction enumeration gives 1,476 tuples with no coordinate slack and 48 with one unit of slack in one coordinate. Under signed coordinate permutations and direction reversals these 1,524 tuples have 67 representatives. Let $h$ be the product of direction binomials. If $f=gh$, the width identity bounds the quotient in a translated box of these slack widths, so there are at most two possible quotient coefficients. Translate the quotient to the nonnegative slack box. Take the lexicographically first monomial of $h$, whose coefficient is a unit. In increasing lexicographic order of possible quotient sites $t$, choose the coefficient of $f$ at $t$ plus that first monomial from $-1,0,1$. Later quotient sites cannot contribute there. The choice fixes the integer coefficient of $g$ at $t$. Multiply out, discard zero and check all coefficients. There are **zero** nonzero differences with coefficients in $\{-1,0,1\}$. This is an exact exclusion for even arbitrary binary specimens on a $7\times7\times7$ cube, with all seven general-position lattice directions allowed. The enumeration is in tom_cube.py.

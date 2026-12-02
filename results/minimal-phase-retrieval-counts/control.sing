@@ -1,0 +1,11 @@
+// Wang-Xu, end of Theorem 5.3, arXiv:1605.08034.
+// Q=[a,c+i*d;c-i*d,b]. Dot with the three printed Hermitian matrices.
+ring r=0,(a,b,c,d),dp;
+ideal L=-a+b-2*c,-a+2*b-4*c-2*d,a-b;
+ideal G=std(L);
+reduce(a-2*d,G);
+reduce(b-2*d,G);
+reduce(c,G);
+reduce(a*b-c^2-d^2-3*d^2,G);
+dim(G);
+quit;

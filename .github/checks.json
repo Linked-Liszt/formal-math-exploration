@@ -1,0 +1,1792 @@
+{
+ "python": [
+  {
+   "script": "results/anomalous-pdf-edge-rank/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/beamstop-certificate/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/binary-rounding-repair/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/binary-tomography-rounding/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/bueckner-hermite/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/chord-quadrilateral/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/clarke-questions/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/coded-aperture-variance/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/cyclic-masks-and-correlations/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/dead-time-fill-pattern/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/design-curve-s3/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/diffraction-rules-first-tests/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/dulio-peri-stability/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/ehrhart-dilates/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/eight-deck-collision/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/eight-direction-ghost/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/five-floodlights/verify.py",
+   "deps": [],
+   "lfs": [
+    "results/five-floodlights/**"
+   ]
+  },
+  {
+   "script": "results/floodlights-ngon/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/freyer-henk-lattice-counts/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/fuglede-52-78/verify.py",
+   "deps": [
+    "fuglede-three-dim"
+   ],
+   "lfs": [
+    "results/fuglede-52-78/**",
+    "results/fuglede-three-dim/**"
+   ]
+  },
+  {
+   "script": "results/fuglede-three-dim/verify.py",
+   "deps": [],
+   "lfs": [
+    "results/fuglede-three-dim/**"
+   ]
+  },
+  {
+   "script": "results/ghost-general-bound/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/golay-parity/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/hexagonal-shadows/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/imaging-rules-first-tests/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/inverse-problems-first-tests/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/kim-song-odd-autocorrelation/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/laue-phantom-grains/verify.py",
+   "deps": [
+    "laue-wrong-orientation"
+   ],
+   "lfs": []
+  },
+  {
+   "script": "results/laue-strain-error-bound/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/laue-strain-identifiability/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/laue-two-cutoff-certificate/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/laue-wrong-orientation/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/magnetic-tomography-xmld/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/mirror-room-four-sources/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/mirror-room-questions/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/nine-direction-ghost/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/pair-sums-sixteen/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/permutation-xray-adjacent/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/planar-covariogram/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/powder-s12/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/published-claim-audits/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/radon-spectrum/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/rainbow-filter-scan/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/random-illumination-corrected/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/reconstruction-first-tests/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/seven-deck-collision/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/seven-direction-ghost/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/seven-point-xrays/verify.py",
+   "deps": [],
+   "lfs": [
+    "results/seven-point-xrays/**"
+   ]
+  },
+  {
+   "script": "results/signal-recovery-first-tests/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/six-direction-uniqueness/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/smallest-case-audits-2/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/so-integral-circulant/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/sparse-periodic-higher-dim/verify.py",
+   "deps": [
+    "sparse-periodic-threshold"
+   ],
+   "lfs": [
+    "results/sparse-periodic-threshold/**"
+   ]
+  },
+  {
+   "script": "results/sparse-periodic-phase-retrieval/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/sparse-periodic-threshold/verify.py",
+   "deps": [],
+   "lfs": [
+    "results/sparse-periodic-threshold/**"
+   ]
+  },
+  {
+   "script": "results/sphere-quadrature-44/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/stlift-half-overlap/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/strain-tomography-one-axis/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/table-entries-masks/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/table-entries-reconstruction/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/thin-simplex-odd/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/three-floodlights-triangle/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/three-masks-four-sites/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/three-phase-correlation-channels/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/three-site-pdf/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/turnpike-multiplicity/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/two-site-pdf/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/vandermonde-four-nodes/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/xpcs-log-lag-schedules/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/dihedral-moments-length-five/crosscheck/verify.py",
+   "deps": [],
+   "lfs": []
+  },
+  {
+   "script": "results/xpcs-log-lag-schedules/crosscheck/verify.py",
+   "deps": [],
+   "lfs": []
+  }
+ ],
+ "lean": [
+  {
+   "file": "results/absorbed-projection-switch/Check.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/anomalous-pdf-edge-rank/Check.lean",
+   "needs": [],
+   "peak_gb": 4.6
+  },
+  {
+   "file": "results/binary-tomography-rounding/Check.lean",
+   "needs": [],
+   "peak_gb": 4.8
+  },
+  {
+   "file": "results/bueckner-hermite/Check.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/bueckner-hermite/Check5.lean",
+   "needs": [],
+   "peak_gb": 4.8
+  },
+  {
+   "file": "results/bueckner-hermite/CheckGeneral.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/chord-quadrilateral/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/clarke-questions/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/coded-aperture-variance/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/cyclic-masks-and-correlations/Check.lean",
+   "needs": [],
+   "peak_gb": 7.7
+  },
+  {
+   "file": "results/daxm-dilatation-from-equilibrium/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/dead-time-fill-pattern/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/design-curve-s3/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/diffraction-rules-first-tests/Check.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/dihedral-moments-length-five/Check.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/dulio-peri-stability/Check.lean",
+   "needs": [],
+   "peak_gb": 1.5
+  },
+  {
+   "file": "results/ehrhart-dilates/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/eight-deck-collision/Check.lean",
+   "needs": [],
+   "peak_gb": 9.1
+  },
+  {
+   "file": "results/five-floodlights/Check-f1.lean",
+   "needs": [
+    "XrayMath.Floodlights.Proved"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "file": "results/five-floodlights/Check.lean",
+   "needs": [],
+   "peak_gb": 4.6
+  },
+  {
+   "file": "results/floodlights-hexagon/Check.lean",
+   "needs": [
+    "XrayMath.Floodlights.Light"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/floodlights-ngon/Check.lean",
+   "needs": [
+    "XrayMath.Floodlights.Light"
+   ],
+   "peak_gb": 4.7
+  },
+  {
+   "file": "results/freyer-henk-lattice-counts/Check.lean",
+   "needs": [],
+   "peak_gb": 2.6
+  },
+  {
+   "file": "results/fuglede-52-78/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/fuglede-finite-groups/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/fuglede-three-dim/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/golay-parity/Check.lean",
+   "needs": [],
+   "peak_gb": 4.5
+  },
+  {
+   "file": "results/hexagonal-shadows/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/imaging-rules-first-tests/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/inverse-problems-first-tests/Check.lean",
+   "needs": [],
+   "peak_gb": 4.5
+  },
+  {
+   "file": "results/kim-song-odd-autocorrelation/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/laue-angular-exclusion/Check.lean",
+   "needs": [],
+   "peak_gb": 4.5
+  },
+  {
+   "file": "results/laue-phantom-grains/Check.lean",
+   "needs": [],
+   "peak_gb": 5.9
+  },
+  {
+   "file": "results/laue-two-cutoff-certificate/Check.lean",
+   "needs": [],
+   "peak_gb": 4.6
+  },
+  {
+   "file": "results/magnetic-tomography-kernel/Check.lean",
+   "needs": [],
+   "peak_gb": 4.5
+  },
+  {
+   "file": "results/magnetic-tomography-xmld/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/minimal-phase-retrieval-counts/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/mirror-room-four-sources/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/mirror-room-questions/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/modulator-uniqueness/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/nine-direction-ghost/Check.lean",
+   "needs": [],
+   "peak_gb": 5.2
+  },
+  {
+   "file": "results/pair-sums-sixteen/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/permutation-xray-adjacent/Check.lean",
+   "needs": [],
+   "peak_gb": 6.8
+  },
+  {
+   "file": "results/planar-covariogram/CheckOpus.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/point-xrays-general/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/proof-gap-audits/Check.lean",
+   "needs": [],
+   "peak_gb": 10.0
+  },
+  {
+   "file": "results/ptychography-scan-criterion/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/published-claim-audits/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/radon-spectrum/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/rainbow-filter-scan/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/random-illumination-corrected/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/reconstruction-first-tests/Check.lean",
+   "needs": [],
+   "peak_gb": 5.6
+  },
+  {
+   "file": "results/seven-deck-collision/Check.lean",
+   "needs": [],
+   "peak_gb": 4.7
+  },
+  {
+   "file": "results/seven-point-xrays/Check.lean",
+   "needs": [],
+   "peak_gb": 4.8
+  },
+  {
+   "file": "results/signal-recovery-first-tests/Check.lean",
+   "needs": [],
+   "peak_gb": 5.4
+  },
+  {
+   "file": "results/six-direction-uniqueness/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/skew-schur-ehrhart/Check.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/smallest-case-audits-2/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/so-integral-circulant/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/so-integral-circulant/So3.lean",
+   "needs": [],
+   "peak_gb": 4.5
+  },
+  {
+   "file": "results/sparse-periodic-higher-dim/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/sparse-periodic-phase-retrieval/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/sparse-periodic-threshold/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/sphere-quadrature-44/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/strain-tomography-one-axis/Check.lean",
+   "needs": [],
+   "peak_gb": 4.7
+  },
+  {
+   "file": "results/table-entries-masks/Check.lean",
+   "needs": [],
+   "peak_gb": 4.7
+  },
+  {
+   "file": "results/table-entries-reconstruction/Check.lean",
+   "needs": [],
+   "peak_gb": 5.0
+  },
+  {
+   "file": "results/tensor-direction-counts/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/thin-simplex-odd/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/three-floodlights-triangle/Check.lean",
+   "needs": [
+    "XrayMath.Floodlights.Statement"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "file": "results/three-masks-four-sites/Check.lean",
+   "needs": [],
+   "peak_gb": 4.7
+  },
+  {
+   "file": "results/three-phase-correlation-channels/Check.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/three-site-pdf/Check.lean",
+   "needs": [],
+   "peak_gb": 4.5
+  },
+  {
+   "file": "results/turnpike-multiplicity/Check.lean",
+   "needs": [],
+   "peak_gb": 4.4
+  },
+  {
+   "file": "results/vandermonde-four-nodes/Check.lean",
+   "needs": [],
+   "peak_gb": 4.7
+  },
+  {
+   "file": "results/xpcs-log-lag-schedules/Check-golden.lean",
+   "needs": [],
+   "peak_gb": 4.3
+  },
+  {
+   "file": "results/xpcs-log-lag-schedules/Check.lean",
+   "needs": [],
+   "peak_gb": 4.2
+  }
+ ],
+ "lean_library": [
+  {
+   "name": "XrayMath.Beamstop.Proved",
+   "imports": [
+    "XrayMath.Beamstop.Statement",
+    "XrayMath.Core.Proved"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Beamstop.Statement",
+   "imports": [
+    "XrayMath.Core.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Core.Proved",
+   "imports": [
+    "XrayMath.Core.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Core.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Cover",
+   "imports": [
+    "XrayMath.Floodlights.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Light",
+   "imports": [
+    "XrayMath.Floodlights.Cover"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Normalise",
+   "imports": [
+    "XrayMath.Floodlights.Sound"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Proved",
+   "imports": [
+    "XrayMath.Floodlights.Normalise"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Slider",
+   "imports": [
+    "XrayMath.Floodlights.Light"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Sound",
+   "imports": [
+    "XrayMath.Floodlights.Slider"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Floodlights.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Balance",
+   "imports": [
+    "XrayMath.Ghost.Coordinates"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Bezout",
+   "imports": [
+    "XrayMath.Ghost.Cubics"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Chords",
+   "imports": [
+    "XrayMath.Ghost.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.CommonFactor",
+   "imports": [
+    "XrayMath.Ghost.Bezout"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Conic",
+   "imports": [
+    "XrayMath.Ghost.Hyperbola"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Coordinates",
+   "imports": [
+    "XrayMath.Ghost.Hankel"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Cubics",
+   "imports": [
+    "XrayMath.Ghost.Integration"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Hankel",
+   "imports": [
+    "XrayMath.Ghost.Seventh"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Hyperbola",
+   "imports": [
+    "XrayMath.Ghost.Chords"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Integration",
+   "imports": [
+    "XrayMath.Ghost.Moments"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.LatticeConic",
+   "imports": [
+    "XrayMath.Ghost.Conic",
+    "XrayMath.Ghost.Integration"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Moments",
+   "imports": [
+    "XrayMath.Ghost.Projections"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Projections",
+   "imports": [
+    "XrayMath.Ghost.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Proved",
+   "imports": [
+    "XrayMath.Ghost.Statement",
+    "XrayMath.Ghost.Balance",
+    "XrayMath.Ghost.CommonFactor",
+    "XrayMath.Ghost.LatticeConic",
+    "XrayMath.Ghost.Witness"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "name": "XrayMath.Ghost.Seventh",
+   "imports": [
+    "XrayMath.Ghost.Cubics"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost.Witness",
+   "imports": [
+    "XrayMath.Ghost.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Balance",
+   "imports": [
+    "XrayMath.Ghost8.Coordinates"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "name": "XrayMath.Ghost8.Bezout",
+   "imports": [
+    "XrayMath.Ghost.Bezout"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Conic",
+   "imports": [
+    "XrayMath.Ghost8.Hyperbola"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Coordinates",
+   "imports": [
+    "XrayMath.Ghost.Coordinates",
+    "XrayMath.Ghost8.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Eighth",
+   "imports": [
+    "XrayMath.Ghost8.Moments",
+    "XrayMath.Ghost.Cubics"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Evaluation",
+   "imports": [
+    "XrayMath.Ghost.Cubics"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Exceptions",
+   "imports": [
+    "XrayMath.Ghost.Bezout"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Hankel",
+   "imports": [
+    "XrayMath.Ghost8.Balance",
+    "XrayMath.Ghost8.Eighth",
+    "XrayMath.Ghost8.Residues"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "name": "XrayMath.Ghost8.Hyperbola",
+   "imports": [
+    "XrayMath.Ghost.Chords"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.LatticeConic",
+   "imports": [
+    "XrayMath.Ghost8.Conic",
+    "XrayMath.Ghost.Integration"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Moments",
+   "imports": [
+    "XrayMath.Ghost8.Statement",
+    "XrayMath.Ghost.Integration"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Pairing",
+   "imports": [
+    "XrayMath.Ghost8.Evaluation"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Proved",
+   "imports": [
+    "XrayMath.Ghost8.Statement",
+    "XrayMath.Ghost8.Hankel",
+    "XrayMath.Ghost8.Pairing",
+    "XrayMath.Ghost8.Quartics",
+    "XrayMath.Ghost8.LatticeConic",
+    "XrayMath.Ghost8.Witness",
+    "XrayMath.Ghost.Proved"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "name": "XrayMath.Ghost8.Quartics",
+   "imports": [
+    "XrayMath.Ghost8.Evaluation",
+    "XrayMath.Ghost8.Bezout",
+    "XrayMath.Ghost8.Exceptions"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Residues",
+   "imports": [
+    "XrayMath.Ghost8.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Statement",
+   "imports": [
+    "XrayMath.Ghost.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Ghost8.Witness",
+   "imports": [
+    "XrayMath.Ghost8.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Asymptotic",
+   "imports": [
+    "XrayMath.GhostGeneral.Sharp"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Balance",
+   "imports": [
+    "XrayMath.Ghost.Coordinates",
+    "XrayMath.GhostGeneral.Transport"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Gauss",
+   "imports": [
+    "XrayMath.GhostGeneral.Pivot"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Length",
+   "imports": [
+    "XrayMath.GhostGeneral.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Main",
+   "imports": [
+    "XrayMath.GhostGeneral.Length",
+    "XrayMath.GhostGeneral.Moments",
+    "XrayMath.GhostGeneral.Rectangle"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Moments",
+   "imports": [
+    "XrayMath.GhostGeneral.Rank",
+    "XrayMath.GhostGeneral.Newton"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Newton",
+   "imports": [
+    "XrayMath.GhostGeneral.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Orbit",
+   "imports": [
+    "XrayMath.GhostGeneral.Balance"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Pivot",
+   "imports": [
+    "XrayMath.GhostGeneral.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Product",
+   "imports": [
+    "XrayMath.GhostGeneral.Gauss"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Proved",
+   "imports": [
+    "XrayMath.GhostGeneral.Asymptotic"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Rank",
+   "imports": [
+    "XrayMath.GhostGeneral.Orbit"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Rectangle",
+   "imports": [
+    "XrayMath.GhostGeneral.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Sharp",
+   "imports": [
+    "XrayMath.GhostGeneral.Main"
+   ],
+   "peak_gb": 4.2
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Statement",
+   "imports": [
+    "XrayMath.Ghost.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Substitution",
+   "imports": [
+    "XrayMath.GhostGeneral.Product"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.GhostGeneral.Transport",
+   "imports": [
+    "XrayMath.GhostGeneral.Substitution"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Converse",
+   "imports": [
+    "XrayMath.Laue.Dimension"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Dimension",
+   "imports": [
+    "XrayMath.Laue.Frame"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Energy",
+   "imports": [
+    "XrayMath.Laue.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Frame",
+   "imports": [
+    "XrayMath.Laue.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Proved",
+   "imports": [
+    "XrayMath.Laue.Converse",
+    "XrayMath.Laue.Rational",
+    "XrayMath.Laue.Energy"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Rational",
+   "imports": [
+    "XrayMath.Laue.Frame"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Laue.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.Bounds",
+   "imports": [
+    "XrayMath.LaueError.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.Fixtures",
+   "imports": [
+    "XrayMath.LaueError.Bounds"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.Geometry",
+   "imports": [
+    "XrayMath.LaueError.Fixtures"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.Proved",
+   "imports": [
+    "XrayMath.LaueError.Geometry",
+    "XrayMath.LaueError.Strain"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.Strain",
+   "imports": [
+    "XrayMath.LaueError.StrainStatement",
+    "XrayMath.LaueError.Bounds"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.LaueError.StrainStatement",
+   "imports": [
+    "XrayMath.LaueError.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.BasisTheta",
+   "imports": [
+    "XrayMath.Pdf.Shells",
+    "XrayMath.Pdf.ThetaLattice"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.BinaryShells",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Bravais",
+   "imports": [
+    "XrayMath.Pdf.ShapeAssembly",
+    "XrayMath.Pdf.IndexTwo",
+    "XrayMath.Pdf.Rigidity"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.CenteredRow",
+   "imports": [
+    "XrayMath.Pdf.ShellResidual"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Coefficients",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.CoordinateShells",
+   "imports": [
+    "XrayMath.Pdf.Reduction",
+    "XrayMath.Pdf.ShellResidual"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.FirstShell",
+   "imports": [
+    "XrayMath.Pdf.Reciprocal",
+    "XrayMath.Pdf.Reduction"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.FixedFrames",
+   "imports": [
+    "XrayMath.Pdf.FrameGeometry"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.FixedOffsets",
+   "imports": [
+    "XrayMath.Pdf.FixedFrames",
+    "XrayMath.Pdf.ReducedShells",
+    "XrayMath.Pdf.CenteredRow"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.FixedRigidity",
+   "imports": [
+    "XrayMath.Pdf.Hexagonal",
+    "XrayMath.Pdf.ShapeAssembly"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.FrameGeometry",
+   "imports": [
+    "XrayMath.Pdf.CoordinateShells",
+    "XrayMath.Pdf.Reciprocal"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Hexagonal",
+   "imports": [
+    "XrayMath.Pdf.FixedOffsets"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.IndexTwo",
+   "imports": [
+    "XrayMath.Pdf.CenteredRow"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.LowShells",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.NormalFrames",
+   "imports": [
+    "XrayMath.Pdf.FrameGeometry",
+    "XrayMath.Pdf.FirstShell"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.PairedFrame",
+   "imports": [
+    "XrayMath.Pdf.NormalFrames",
+    "XrayMath.Pdf.PairedShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.PairedShells",
+   "imports": [
+    "XrayMath.Pdf.ShellResidual",
+    "XrayMath.Pdf.LowShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.PrimitiveRows",
+   "imports": [
+    "XrayMath.Pdf.LowShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Proved",
+   "imports": [
+    "XrayMath.Pdf.Statement",
+    "XrayMath.Pdf.Bravais",
+    "XrayMath.Pdf.FixedRigidity"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Reciprocal",
+   "imports": [
+    "XrayMath.Pdf.BasisTheta"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ReducedShells",
+   "imports": [
+    "XrayMath.Pdf.ShellResidual"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Reduction",
+   "imports": [
+    "XrayMath.Pdf.Shells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Rigidity",
+   "imports": [
+    "XrayMath.Pdf.Reciprocal",
+    "XrayMath.Pdf.ShellTransform"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ShapeAssembly",
+   "imports": [
+    "XrayMath.Pdf.ShapeComparison",
+    "XrayMath.Pdf.PairedFrame",
+    "XrayMath.Pdf.UnitShell"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ShapeComparison",
+   "imports": [
+    "XrayMath.Pdf.ShellComparison",
+    "XrayMath.Pdf.SmallPrimitive",
+    "XrayMath.Pdf.PrimitiveRows"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ShellComparison",
+   "imports": [
+    "XrayMath.Pdf.PairedShells",
+    "XrayMath.Pdf.StripShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ShellResidual",
+   "imports": [
+    "XrayMath.Pdf.BinaryShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ShellTransform",
+   "imports": [
+    "XrayMath.Pdf.BasisTheta",
+    "XrayMath.Pdf.Coefficients"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Shells",
+   "imports": [
+    "XrayMath.Pdf.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.SmallPrimitive",
+   "imports": [
+    "XrayMath.Pdf.BinaryShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.StripShells",
+   "imports": [
+    "XrayMath.Pdf.ShellResidual"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.ThetaLattice",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Pdf.UnitShell",
+   "imports": [
+    "XrayMath.Pdf.ShellResidual"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.AmbientShells",
+   "imports": [
+    "XrayMath.Powder.EisensteinRegular",
+    "XrayMath.Powder.ShellCertificate"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.EisensteinRegular",
+   "imports": [
+    "XrayMath.Powder.SmallDiscriminant",
+    "XrayMath.Powder.MordellAux"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.MordellAux",
+   "imports": [
+    "XrayMath.Powder.Targets"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.RegularCovers",
+   "imports": [
+    "XrayMath.Powder.ShellCertificate"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.S12",
+   "imports": [
+    "XrayMath.Powder.Targets2",
+    "XrayMath.Powder.RegularCovers",
+    "XrayMath.Powder.EisensteinRegular"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.S12Binary",
+   "imports": [
+    "XrayMath.Powder.S12Frontier"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.S12Frontier",
+   "imports": [
+    "XrayMath.Powder.S12",
+    "XrayMath.Powder.Shells12",
+    "XrayMath.Powder.AmbientShells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.ShellCertificate",
+   "imports": [
+    "XrayMath.Powder.Targets"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.Shells12",
+   "imports": [
+    "XrayMath.Powder.ShellCertificate"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.SmallDiscriminant",
+   "imports": [
+    "XrayMath.Powder.Targets"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.Targets",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Powder.Targets2",
+   "imports": [
+    "XrayMath.Powder.Targets"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.PowderS12.Closure",
+   "imports": [
+    "XrayMath.PowderS12.Statement",
+    "XrayMath.PowderS12.Identities"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.PowderS12.Identities",
+   "imports": [
+    "XrayMath.Powder.S12Binary"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.PowderS12.Proved",
+   "imports": [
+    "XrayMath.PowderS12.Reduction",
+    "XrayMath.PowderS12.Closure",
+    "XrayMath.PowderS12.Shells"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.PowderS12.Reduction",
+   "imports": [
+    "XrayMath.PowderS12.Statement",
+    "XrayMath.PowderS12.Identities"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.PowderS12.Shells",
+   "imports": [
+    "XrayMath.PowderS12.Closure"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.PowderS12.Statement",
+   "imports": [
+    "XrayMath.Powder.Targets2"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Decoder",
+   "imports": [
+    "XrayMath.Rounding.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Examples",
+   "imports": [
+    "XrayMath.Rounding.Instances"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Grid",
+   "imports": [
+    "XrayMath.Rounding.Decoder"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Instances",
+   "imports": [
+    "XrayMath.Rounding.Grid"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Necessity",
+   "imports": [
+    "XrayMath.Rounding.Grid",
+    "XrayMath.Rounding.Statement2"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Noise",
+   "imports": [
+    "XrayMath.Rounding.Instances",
+    "XrayMath.Rounding.Statement2"
+   ],
+   "peak_gb": 17.7
+  },
+  {
+   "name": "XrayMath.Rounding.Proved",
+   "imports": [
+    "XrayMath.Rounding.Instances",
+    "XrayMath.Rounding.Noise",
+    "XrayMath.Rounding.Necessity",
+    "XrayMath.Rounding.Examples"
+   ],
+   "peak_gb": 4.1
+  },
+  {
+   "name": "XrayMath.Rounding.Statement",
+   "imports": [],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath.Rounding.Statement2",
+   "imports": [
+    "XrayMath.Rounding.Statement"
+   ],
+   "peak_gb": 5.0
+  },
+  {
+   "name": "XrayMath",
+   "imports": [
+    "XrayMath.Beamstop.Proved",
+    "XrayMath.Floodlights.Light",
+    "XrayMath.Floodlights.Proved",
+    "XrayMath.Floodlights.Statement",
+    "XrayMath.Ghost.Proved",
+    "XrayMath.Ghost8.Proved",
+    "XrayMath.GhostGeneral.Proved",
+    "XrayMath.Laue.Proved",
+    "XrayMath.LaueError.Proved",
+    "XrayMath.Pdf.Proved",
+    "XrayMath.PowderS12.Proved",
+    "XrayMath.Rounding.Proved"
+   ],
+   "peak_gb": 5.0
+  }
+ ]
+}

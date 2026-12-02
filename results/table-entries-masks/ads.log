@@ -1,0 +1,111 @@
+56.20.0 cross sum impossible
+56.20.1 cross sum impossible
+56.20.2 cross sum impossible
+56.20.3 cross sum impossible
+56.20.4 cross sum impossible
+56.20.5 cross sum impossible
+56.20.6 within sum impossible
+56.20.7 within sum impossible
+56.20.8 exhaust A=9703 B=1086601 targets=1 pairs=0
+56.20.9 cross sum impossible
+56.20.10 cross sum impossible
+56.21.0 cross sum impossible
+56.21.1 cross sum impossible
+56.21.2 cross sum impossible
+56.21.3 cross sum impossible
+56.21.4 cross sum impossible
+56.21.5 cross sum impossible
+56.21.6 cross sum impossible
+56.21.7 within sum impossible
+56.21.8 FOUND 0 1 2 4 9 12 13 16 17 18 19 24 27 29 30 37 43 47 49 51 53
+56.22.0 cross sum impossible
+56.22.1 cross sum impossible
+56.22.2 cross sum impossible
+56.22.3 cross sum impossible
+56.22.4 cross sum impossible
+56.22.5 cross sum impossible
+56.22.6 cross sum impossible
+56.22.7 cross sum impossible
+56.22.8 exhaust A=9703 B=1432860 targets=78 pairs=4824
+56.22.9 FOUND 0 2 4 5 7 15 16 17 18 20 21 24 25 26 27 32 33 39 43 47 51 53
+56.23.0 cross sum impossible
+56.23.1 cross sum impossible
+56.23.2 cross sum impossible
+56.23.3 cross sum impossible
+56.23.4 cross sum impossible
+56.23.5 cross sum impossible
+56.23.6 cross sum impossible
+56.23.7 cross sum impossible
+56.23.8 cross sum impossible
+56.23.9 exhaust A=21170 B=1432860 targets=1287 pairs=213178
+56.23.10 exhaust A=40115 B=1337220 targets=13 pairs=3656
+56.23.11 within sum impossible
+56.24.0 cross sum impossible
+56.24.1 cross sum impossible
+56.24.2 cross sum impossible
+56.24.3 cross sum impossible
+56.24.4 cross sum impossible
+56.24.5 cross sum impossible
+56.24.6 cross sum impossible
+56.24.7 cross sum impossible
+56.24.8 cross sum impossible
+56.24.9 cross sum impossible
+56.24.10 exhaust A=40115 B=1432860 targets=13 pairs=1720
+56.24.11 within sum impossible
+56.24.12 within sum impossible
+56.25.0 cross sum impossible
+56.25.1 cross sum impossible
+56.25.2 cross sum impossible
+56.25.3 cross sum impossible
+56.25.4 cross sum impossible
+56.25.5 cross sum impossible
+56.25.6 cross sum impossible
+56.25.7 cross sum impossible
+56.25.8 cross sum impossible
+56.25.9 within sum impossible
+56.25.10 within sum impossible
+56.25.11 exhaust A=65151 B=1432860 targets=78 pairs=26990
+56.25.12 cross sum impossible
+56.26.0 cross sum impossible
+56.26.1 cross sum impossible
+56.26.2 cross sum impossible
+56.26.3 cross sum impossible
+56.26.4 cross sum impossible
+56.26.5 cross sum impossible
+56.26.6 cross sum impossible
+56.26.7 cross sum impossible
+56.26.8 cross sum impossible
+56.26.9 cross sum impossible
+56.26.10 within sum impossible
+56.26.11 exhaust A=65151 B=1337220 targets=78 pairs=21174
+56.26.12 exhaust A=92292 B=1432860 targets=1287 pairs=434014
+56.26.13 cross sum impossible
+56.27.0 cross sum impossible
+56.27.1 cross sum impossible
+56.27.2 cross sum impossible
+56.27.3 cross sum impossible
+56.27.4 cross sum impossible
+56.27.5 cross sum impossible
+56.27.6 cross sum impossible
+56.27.7 cross sum impossible
+56.27.8 cross sum impossible
+56.27.9 cross sum impossible
+56.27.10 within sum impossible
+56.27.11 exhaust A=65151 B=1086601 targets=1 pairs=864
+56.27.12 exhaust A=92292 B=1337220 targets=715 pairs=285947
+56.27.13 exhaust A=113184 B=1432860 targets=1716 pairs=716198
+56.28.0 cross sum impossible
+56.28.1 cross sum impossible
+56.28.2 cross sum impossible
+56.28.3 cross sum impossible
+56.28.4 cross sum impossible
+56.28.5 cross sum impossible
+56.28.6 cross sum impossible
+56.28.7 cross sum impossible
+56.28.8 cross sum impossible
+56.28.9 cross sum impossible
+56.28.10 cross sum impossible
+56.28.11 within sum impossible
+56.28.12 exhaust A=92292 B=1086601 targets=286 pairs=80035
+56.28.13 exhaust A=113184 B=1337220 targets=1716 pairs=570842
+56.28.14 exhaust A=121466 B=1432860 targets=1716 pairs=645900

@@ -1,0 +1,35 @@
+# A18 run log
+
+## 1. Permutation reconstructibility
+
+Ma–Zhong–Zhang define a k-minor by standardizing a subsequence, and ask to recover a labelled permutation from the multiset of all such minors. The publisher's Table 2 gives 1,2,3,4,4,4,4,5,5,5 followed by [5,8] and [5,9]. Its Table 1 concerns binary sequences. Raykova's earlier reconstruction paper distinguishes set and multiset variants. We used the journal table as the source for this item. [Journal Table 2](https://www.aimsciences.org/article/doi/10.3934/amc.2025044) · [Ma–Zhong–Zhang preprint](https://arxiv.org/abs/2411.12718) · [Earlier permutation reconstruction paper](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v13i1r66)
+
+Rather than update 84 cards on each adjacent-value swap, I used the marked-subsequence idea in the seven-deck result. Four quadrant sizes at the marked symbol can be computed from a permutation prefix. On orders five at lengths 8–12 the keys have no ties within any inversion slice. Direct vector comparisons were needed at some smaller orders. The exact total number of equal-deck unordered pairs in the four lower-bound runs was 1, 2, 1, 2 at (n,k) = (2,1), (3,2), (4,3), (8,4), respectively. The first witnesses in zero-based notation were 01/10, 021/102, 1302/2031, and 13026475/20315746. Appending increasing maxima gives lower witnesses at every intermediate length. The full threshold runs visited n! permutations and returned zero colliding pairs at every n from 1 to 12. Inversion-slice sizes can also be recovered by convolving successively with vectors of ones of lengths 1 through n.
+
+## 2. Aperiodic homometry
+
+The OEIS-maintained text record gives the normalization, the independent quotient by reflection on each member, the unordered-pair convention, and data through diameter 29. Its last two entries are credited to Sean A. Irvine. Rosenblatt and Seymour describe homometry through full difference multiplicities and the Patterson convolution. Grimm and Baake give the autocorrelation interpretation for diffraction. Our count concerns finite integer-line supports. [OEIS source record](https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A401/A401047.seq) · [Rosenblatt–Seymour](https://epubs.siam.org/doi/abs/10.1137/0603035) · [Grimm–Baake](https://arxiv.org/abs/0808.0094)
+
+The replay gave zero at diameters 0–10. At diameters 11–29 it gave, in order, 2, 6, 12, 16, 37, 55, 106, 160, 288, 424, 740, 987, 1753, 2570, 4199, 5775, 9079, 12920, 20211. At 28 the product test admitted two false pairs, at 29 one and at 30 one. Exact popcounts discarded each. Pairwise comparison also counts the six contributions of a four-class fiber without identifying a privileged member.
+
+The four new values and candidate totals are in the README. The largest diameter-33 slice held 300,546,630 16-byte records. For diameter 34 and weight 18, the 33 interior bits have weight 16. Of these masks binom(16,8) are palindromes (the middle bit must be zero). The corresponding reflection quotient needs (binom(33,16)+binom(16,8))/2 = 583,407,990 records, or 9,334,527,840 bytes. Diameter 33 is the last whole row in this single-weight-slice implementation under the cap.
+
+## 3. Generalized Golomb rulers
+
+OEIS A395265 asks for n integer marks with at most five occurrences of any nonzero signed difference. Positive differences suffice by sign symmetry. Gupta–O’Bryant Table 1 is indexed by g and b=n−g. The last filled cell of row g=5 is b=14 (diameter 50); the target cell b=15 is blank. [OEIS source record](https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A395/A395265.seq) · [Table 1 and definitions](https://arxiv.org/html/2605.14229v2#T1)
+
+An initial version used only the endpoint-gap slack. It took over a billion recursive calls to find a witness at 18 marks and diameter 45. Charging long near-index distances and short far-index distances against the same slack and searching inward from both ends reduced that row to 55,212 calls. All reported ruler results use the strengthened bound and freshly computed smaller optima. Recovered diameters at 1–19 were 0,1,2,3,4,5,7,9,11,14,16,20,23,27,31,35,40,45,50. At twenty marks the 55 search used r=3 and initial slack 3. All 15,266,561 calls failed. At 56 a witness appeared after 409,478 calls. Feasibility was checked by enumerating all 190 positive differences.
+
+## 4. Width-two nonograms
+
+Felgenhauer's own OEIS entry defines exactly the row and column run clues, addresses the yesnogram variant, and ends at n=22. The linked personal enumeration page was inaccessible to the web tool. I confirmed the definition and published values from the OEIS text and did not inspect his Rust implementation. [OEIS source record](https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A383/A383345.seq) · [Author's enumeration page](https://int-e.eu/nono/)
+
+The search counts the language of original grids for which a second grid exists. Representing its union as a decision diagram avoids both enumerating all grid pairs and counting an original several times. Each complete row sequence of length n is covered. Heights 0–22 matched every source term. At height 22 there were 111,523 memoized comparison states, 597,779 diagram nodes including terminals, and 878,093 memoized unions. At 23 these counts were 170,717, 1,002,097 and 1,509,215. Of the 4^23 grids, 36,348,568,007,040 had unique clues. A separate literal Python enumeration groups full clue tuples through height six.
+
+## Literature and verification scope
+
+Checked on 2026-11-29. Searched the exact sequence identifiers, author/title and parameter combinations, permutation 5-deck and 5-profile injectivity, ruler G(5,20), diameter-30 homometric census, and width-two nonograms at 23, including searches for extensions, corrections, arXiv, GitHub and Lean. Checked identifiers/author names against the local AI-results catalogue and mathlib. These searches located the primary records above and no prior resolution of the target cells. Priority is unverified.
+
+The submitted file uses a list-permutation statement for equal card multiplicities. Its auxiliary pattern list only has to cover the two computed decks; the lemma checks both membership conditions and counts, then handles every pattern outside the list by zero counts. A first attempt to use library merge sort did not reduce under the kernel checker; sorting entire card lists by insertion exceeded the memory target. Direct counting over the 24 four-patterns succeeded. Each printed theorem has only the three allowed axioms. Lean checks concrete witnesses. The computational coverage arguments are in PROOF.md and require independent review.
+
+Final packaging replay: the documented shell driver rebuilt all four executables and completed under the 6 GiB scope with a fresh checkpoint namespace. All 34 distance output rows, including candidate counts and sample masks, matched the first run byte for byte. All permutation inversion-slice sizes passed the Mahonian recurrence. The final ruler and nonogram outputs matched. This same-implementation replay checks packaging and determinism; independent refereeing remains outstanding.

@@ -1,0 +1,11 @@
+{
+  "side": 6,
+  "cases": 15,
+  "verdict": "s VERIFIED",
+  "variables": 1848,
+  "clauses": 30598,
+  "sha256": {
+    "residual.cnf": "200fae1886f57173a10b1bcdb500d03e7ee7f6d44ba606bb7d672bf74678a58a",
+    "residual.drat": "ee5a2f23ea33bb52d3cda9ba75ef40547c1f8c3430f3b8f28b50b9bfd339dfff"
+  }
+}
